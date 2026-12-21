@@ -658,7 +658,7 @@
   "GRASIM": {
     "BC": {
       "last_alert_month": "2026-12",
-      "side": "below"
+      "side": "above"
     },
     "CP": {
       "last_alert_month": null,
@@ -817,7 +817,7 @@
     },
     "month_high": 612.75,
     "month_key": "2026-12",
-    "month_low": 593.0999755859375
+    "month_low": 591.9500122070312
   },
   "HINDALCO": {
     "BC": {
@@ -1305,7 +1305,7 @@
     },
     "TC": {
       "last_alert_month": "2026-12",
-      "side": "above"
+      "side": "below"
     },
     "month_high": 13706.0,
     "month_key": "2026-12",
@@ -1322,7 +1322,7 @@
     },
     "H3": {
       "last_alert_month": "2026-12",
-      "side": "above"
+      "side": "below"
     },
     "L3": {
       "last_alert_month": null,
@@ -1478,7 +1478,7 @@
   "POWERGRID": {
     "BC": {
       "last_alert_month": "2026-12",
-      "side": "above"
+      "side": "below"
     },
     "CP": {
       "last_alert_month": null,
@@ -1818,7 +1818,7 @@
     },
     "L3": {
       "last_alert_month": "2026-12",
-      "side": "above"
+      "side": "below"
     },
     "PrevHigh": {
       "last_alert_month": "2026-12",
