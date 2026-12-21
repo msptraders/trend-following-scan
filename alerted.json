@@ -284,7 +284,7 @@
     },
     "month_high": 1890.9000244140625,
     "month_key": "2026-12",
-    "month_low": 1838.0999755859375
+    "month_low": 1837.9000244140625
   },
   "BAJFINANCE": {
     "BC": {
@@ -571,7 +571,7 @@
     },
     "month_high": 1393.4000244140625,
     "month_key": "2026-12",
-    "month_low": 1326.4000244140625
+    "month_low": 1324.300048828125
   },
   "EICHERMOT": {
     "BC": {
@@ -940,7 +940,7 @@
     },
     "month_high": 1676.0999755859375,
     "month_key": "2026-12",
-    "month_low": 1628.5
+    "month_low": 1627.800048828125
   },
   "INDIGO": {
     "BC": {
@@ -1104,12 +1104,12 @@
     },
     "month_high": 212.8000030517578,
     "month_key": "2026-12",
-    "month_low": 207.49000549316406
+    "month_low": 207.47999572753906
   },
   "JSWSTEEL": {
     "BC": {
       "last_alert_month": null,
-      "side": "below"
+      "side": "above"
     },
     "CP": {
       "last_alert_month": null,
@@ -1564,7 +1564,7 @@
     },
     "CP": {
       "last_alert_month": "2026-12",
-      "side": "above"
+      "side": "below"
     },
     "H3": {
       "last_alert_month": null,
@@ -1818,7 +1818,7 @@
     },
     "L3": {
       "last_alert_month": "2026-12",
-      "side": "above"
+      "side": "below"
     },
     "PrevHigh": {
       "last_alert_month": "2026-12",
@@ -1863,7 +1863,7 @@
     },
     "PrevHigh": {
       "last_alert_month": "2026-12",
-      "side": "above"
+      "side": "below"
     },
     "PrevLow": {
       "last_alert_month": null,
@@ -1965,7 +1965,7 @@
     },
     "month_high": 262.6000061035156,
     "month_key": "2026-12",
-    "month_low": 251.1999969482422
+    "month_low": 250.3000030517578
   },
   "TRENT": {
     "BC": {
@@ -2002,7 +2002,7 @@
     },
     "TC": {
       "last_alert_month": "2026-12",
-      "side": "below"
+      "side": "above"
     },
     "month_high": 3275.800048828125,
     "month_key": "2026-12",
