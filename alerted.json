@@ -571,7 +571,7 @@
     },
     "month_high": 1393.4000244140625,
     "month_key": "2026-12",
-    "month_low": 1323.800048828125
+    "month_low": 1321.0
   },
   "EICHERMOT": {
     "BC": {
@@ -1818,7 +1818,7 @@
     },
     "L3": {
       "last_alert_month": "2026-12",
-      "side": "above"
+      "side": "below"
     },
     "PrevHigh": {
       "last_alert_month": "2026-12",
@@ -2047,6 +2047,6 @@
     },
     "month_high": 12200.0,
     "month_key": "2026-12",
-    "month_low": 11733.0
+    "month_low": 11698.0
   }
 }
