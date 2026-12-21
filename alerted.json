@@ -79,7 +79,7 @@
     },
     "month_high": 1858.0,
     "month_key": "2026-12",
-    "month_low": 1812.300048828125
+    "month_low": 1812.0
   },
   "APOLLOHOSP": {
     "BC": {
@@ -338,7 +338,7 @@
     },
     "H3": {
       "last_alert_month": "2026-12",
-      "side": "below"
+      "side": "above"
     },
     "L3": {
       "last_alert_month": null,
@@ -658,7 +658,7 @@
   "GRASIM": {
     "BC": {
       "last_alert_month": "2026-12",
-      "side": "above"
+      "side": "below"
     },
     "CP": {
       "last_alert_month": null,
@@ -756,7 +756,7 @@
     },
     "PrevHigh": {
       "last_alert_month": "2026-12",
-      "side": "below"
+      "side": "above"
     },
     "PrevLow": {
       "last_alert_month": null,
