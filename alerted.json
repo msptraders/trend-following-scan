@@ -129,7 +129,7 @@
     },
     "CP": {
       "last_alert_month": null,
-      "side": "below"
+      "side": "above"
     },
     "H3": {
       "last_alert_month": "2026-12",
@@ -202,7 +202,7 @@
     },
     "month_high": 1469.699951171875,
     "month_key": "2026-12",
-    "month_low": 1387.0
+    "month_low": 1385.0999755859375
   },
   "BAJAJ-AUTO": {
     "BC": {
@@ -284,7 +284,7 @@
     },
     "month_high": 1890.9000244140625,
     "month_key": "2026-12",
-    "month_low": 1822.5
+    "month_low": 1822.4000244140625
   },
   "BAJFINANCE": {
     "BC": {
@@ -390,8 +390,8 @@
       "side": "below"
     },
     "PrevLow": {
-      "last_alert_month": null,
-      "side": "above"
+      "last_alert_month": "2026-12",
+      "side": "below"
     },
     "R125": {
       "last_alert_month": null,
@@ -407,7 +407,7 @@
     },
     "month_high": 2036.9000244140625,
     "month_key": "2026-12",
-    "month_low": 1986.0
+    "month_low": 1977.800048828125
   },
   "BSE": {
     "BC": {
@@ -653,7 +653,7 @@
     },
     "month_high": 413.70001220703125,
     "month_key": "2026-12",
-    "month_low": 396.70001220703125
+    "month_low": 396.45001220703125
   },
   "GRASIM": {
     "BC": {
@@ -1104,7 +1104,7 @@
     },
     "month_high": 212.8000030517578,
     "month_key": "2026-12",
-    "month_low": 202.5800018310547
+    "month_low": 202.3800048828125
   },
   "JSWSTEEL": {
     "BC": {
@@ -1305,7 +1305,7 @@
     },
     "TC": {
       "last_alert_month": "2026-12",
-      "side": "below"
+      "side": "above"
     },
     "month_high": 13706.0,
     "month_key": "2026-12",
@@ -1760,7 +1760,7 @@
     },
     "month_high": 1169.199951171875,
     "month_key": "2026-12",
-    "month_low": 1125.0
+    "month_low": 1124.5999755859375
   },
   "TATASTEEL": {
     "BC": {
@@ -1965,7 +1965,7 @@
     },
     "month_high": 262.6000061035156,
     "month_key": "2026-12",
-    "month_low": 249.0
+    "month_low": 248.75
   },
   "TRENT": {
     "BC": {
