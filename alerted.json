@@ -338,7 +338,7 @@
     },
     "H3": {
       "last_alert_month": "2026-12",
-      "side": "above"
+      "side": "below"
     },
     "L3": {
       "last_alert_month": null,
@@ -813,7 +813,7 @@
     },
     "TC": {
       "last_alert_month": null,
-      "side": "below"
+      "side": "above"
     },
     "month_high": 612.75,
     "month_key": "2026-12",
@@ -1922,7 +1922,7 @@
       "last_alert_month": null,
       "side": "above"
     },
-    "month_high": 4795.0,
+    "month_high": 4800.0,
     "month_key": "2026-12",
     "month_low": 4644.60009765625
   },
