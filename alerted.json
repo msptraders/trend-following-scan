@@ -227,7 +227,7 @@
     },
     "PrevLow": {
       "last_alert_month": "2026-12",
-      "side": "below"
+      "side": "above"
     },
     "R125": {
       "last_alert_month": null,
@@ -284,7 +284,7 @@
     },
     "month_high": 1890.9000244140625,
     "month_key": "2026-12",
-    "month_low": 1809.199951171875
+    "month_low": 1808.5
   },
   "BAJFINANCE": {
     "BC": {
@@ -407,7 +407,7 @@
     },
     "month_high": 2036.9000244140625,
     "month_key": "2026-12",
-    "month_low": 1970.300048828125
+    "month_low": 1969.699951171875
   },
   "BSE": {
     "BC": {
@@ -653,7 +653,7 @@
     },
     "month_high": 413.70001220703125,
     "month_key": "2026-12",
-    "month_low": 395.8500061035156
+    "month_low": 395.54998779296875
   },
   "GRASIM": {
     "BC": {
@@ -694,7 +694,7 @@
     },
     "month_high": 3166.5,
     "month_key": "2026-12",
-    "month_low": 3048.800048828125
+    "month_low": 3043.5
   },
   "HCLTECH": {
     "BC": {
@@ -981,7 +981,7 @@
     },
     "month_high": 5810.0,
     "month_key": "2026-12",
-    "month_low": 5437.5
+    "month_low": 5437.0
   },
   "INFY": {
     "BC": {
@@ -1478,7 +1478,7 @@
   "POWERGRID": {
     "BC": {
       "last_alert_month": "2026-12",
-      "side": "below"
+      "side": "above"
     },
     "CP": {
       "last_alert_month": null,
@@ -1760,7 +1760,7 @@
     },
     "month_high": 1169.199951171875,
     "month_key": "2026-12",
-    "month_low": 1120.9000244140625
+    "month_low": 1120.699951171875
   },
   "TATASTEEL": {
     "BC": {
@@ -1879,7 +1879,7 @@
     },
     "TC": {
       "last_alert_month": "2026-12",
-      "side": "above"
+      "side": "below"
     },
     "month_high": 964.5,
     "month_key": "2026-12",
@@ -1965,7 +1965,7 @@
     },
     "month_high": 262.6000061035156,
     "month_key": "2026-12",
-    "month_low": 248.1999969482422
+    "month_low": 247.8000030517578
   },
   "TRENT": {
     "BC": {
@@ -1974,7 +1974,7 @@
     },
     "CP": {
       "last_alert_month": null,
-      "side": "below"
+      "side": "above"
     },
     "H3": {
       "last_alert_month": null,
