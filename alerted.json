@@ -227,7 +227,7 @@
     },
     "PrevLow": {
       "last_alert_month": "2026-12",
-      "side": "above"
+      "side": "below"
     },
     "R125": {
       "last_alert_month": null,
@@ -284,7 +284,7 @@
     },
     "month_high": 1890.9000244140625,
     "month_key": "2026-12",
-    "month_low": 1808.5
+    "month_low": 1805.699951171875
   },
   "BAJFINANCE": {
     "BC": {
@@ -325,7 +325,7 @@
     },
     "month_high": 1102.0,
     "month_key": "2026-12",
-    "month_low": 1060.0
+    "month_low": 1059.699951171875
   },
   "BEL": {
     "BC": {
@@ -407,7 +407,7 @@
     },
     "month_high": 2036.9000244140625,
     "month_key": "2026-12",
-    "month_low": 1969.699951171875
+    "month_low": 1968.9000244140625
   },
   "BSE": {
     "BC": {
@@ -653,7 +653,7 @@
     },
     "month_high": 413.70001220703125,
     "month_key": "2026-12",
-    "month_low": 395.54998779296875
+    "month_low": 395.29998779296875
   },
   "GRASIM": {
     "BC": {
@@ -981,7 +981,7 @@
     },
     "month_high": 5810.0,
     "month_key": "2026-12",
-    "month_low": 5437.0
+    "month_low": 5433.0
   },
   "INFY": {
     "BC": {
@@ -1104,7 +1104,7 @@
     },
     "month_high": 212.8000030517578,
     "month_key": "2026-12",
-    "month_low": 200.83999633789062
+    "month_low": 200.75999450683594
   },
   "JSWSTEEL": {
     "BC": {
@@ -1478,7 +1478,7 @@
   "POWERGRID": {
     "BC": {
       "last_alert_month": "2026-12",
-      "side": "above"
+      "side": "below"
     },
     "CP": {
       "last_alert_month": null,
@@ -1596,7 +1596,7 @@
     },
     "month_high": 1838.5,
     "month_key": "2026-12",
-    "month_low": 1744.5
+    "month_low": 1742.4000244140625
   },
   "SBIN": {
     "BC": {
@@ -1801,7 +1801,7 @@
     },
     "month_high": 162.92999267578125,
     "month_key": "2026-12",
-    "month_low": 159.42999267578125
+    "month_low": 159.41000366210938
   },
   "TCS": {
     "BC": {
@@ -1965,7 +1965,7 @@
     },
     "month_high": 262.6000061035156,
     "month_key": "2026-12",
-    "month_low": 247.8000030517578
+    "month_low": 247.3000030517578
   },
   "TRENT": {
     "BC": {
@@ -1974,7 +1974,7 @@
     },
     "CP": {
       "last_alert_month": null,
-      "side": "above"
+      "side": "below"
     },
     "H3": {
       "last_alert_month": null,
