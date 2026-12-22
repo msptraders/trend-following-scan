@@ -157,11 +157,11 @@
     },
     "TC": {
       "last_alert_month": "2026-12",
-      "side": "above"
+      "side": "below"
     },
     "month_high": 2621.39990234375,
     "month_key": "2026-12",
-    "month_low": 2522.800048828125
+    "month_low": 2520.0
   },
   "AXISBANK": {
     "BC": {
@@ -243,7 +243,7 @@
     },
     "month_high": 10760.0,
     "month_key": "2026-12",
-    "month_low": 10248.0
+    "month_low": 10242.0
   },
   "BAJAJFINSV": {
     "BC": {
@@ -284,7 +284,7 @@
     },
     "month_high": 1890.9000244140625,
     "month_key": "2026-12",
-    "month_low": 1826.4000244140625
+    "month_low": 1824.5999755859375
   },
   "BAJFINANCE": {
     "BC": {
@@ -694,7 +694,7 @@
     },
     "month_high": 3166.5,
     "month_key": "2026-12",
-    "month_low": 3079.699951171875
+    "month_low": 3078.800048828125
   },
   "HCLTECH": {
     "BC": {
@@ -1305,7 +1305,7 @@
     },
     "TC": {
       "last_alert_month": "2026-12",
-      "side": "above"
+      "side": "below"
     },
     "month_high": 13706.0,
     "month_key": "2026-12",
@@ -1596,7 +1596,7 @@
     },
     "month_high": 1838.5,
     "month_key": "2026-12",
-    "month_low": 1761.300048828125
+    "month_low": 1750.800048828125
   },
   "SBIN": {
     "BC": {
@@ -1637,7 +1637,7 @@
     },
     "month_high": 1125.199951171875,
     "month_key": "2026-12",
-    "month_low": 1075.199951171875
+    "month_low": 1072.5
   },
   "SHRIRAMFIN": {
     "BC": {
@@ -1760,7 +1760,7 @@
     },
     "month_high": 1169.199951171875,
     "month_key": "2026-12",
-    "month_low": 1138.800048828125
+    "month_low": 1138.0
   },
   "TATASTEEL": {
     "BC": {
@@ -1974,7 +1974,7 @@
     },
     "CP": {
       "last_alert_month": null,
-      "side": "above"
+      "side": "below"
     },
     "H3": {
       "last_alert_month": null,
