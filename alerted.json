@@ -338,7 +338,7 @@
     },
     "H3": {
       "last_alert_month": "2026-12",
-      "side": "below"
+      "side": "above"
     },
     "L3": {
       "last_alert_month": null,
@@ -571,7 +571,7 @@
     },
     "month_high": 1393.4000244140625,
     "month_key": "2026-12",
-    "month_low": 1315.699951171875
+    "month_low": 1315.0
   },
   "EICHERMOT": {
     "BC": {
@@ -1109,7 +1109,7 @@
   "JSWSTEEL": {
     "BC": {
       "last_alert_month": null,
-      "side": "above"
+      "side": "below"
     },
     "CP": {
       "last_alert_month": null,
