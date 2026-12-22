@@ -55,7 +55,7 @@
     },
     "L3": {
       "last_alert_month": "2026-12",
-      "side": "below"
+      "side": "above"
     },
     "PrevHigh": {
       "last_alert_month": null,
@@ -161,7 +161,7 @@
     },
     "month_high": 2621.39990234375,
     "month_key": "2026-12",
-    "month_low": 2520.0
+    "month_low": 2512.0
   },
   "AXISBANK": {
     "BC": {
@@ -694,7 +694,7 @@
     },
     "month_high": 3166.5,
     "month_key": "2026-12",
-    "month_low": 3078.800048828125
+    "month_low": 3074.800048828125
   },
   "HCLTECH": {
     "BC": {
@@ -940,7 +940,7 @@
     },
     "month_high": 1676.0999755859375,
     "month_key": "2026-12",
-    "month_low": 1620.4000244140625
+    "month_low": 1619.9000244140625
   },
   "INDIGO": {
     "BC": {
@@ -1104,7 +1104,7 @@
     },
     "month_high": 212.8000030517578,
     "month_key": "2026-12",
-    "month_low": 202.69000244140625
+    "month_low": 202.5800018310547
   },
   "JSWSTEEL": {
     "BC": {
@@ -1387,7 +1387,7 @@
     },
     "TC": {
       "last_alert_month": "2026-12",
-      "side": "below"
+      "side": "above"
     },
     "month_high": 1328.699951171875,
     "month_key": "2026-12",
@@ -1465,7 +1465,7 @@
     },
     "S125": {
       "last_alert_month": "2026-12",
-      "side": "above"
+      "side": "below"
     },
     "TC": {
       "last_alert_month": "2026-12",
@@ -1760,7 +1760,7 @@
     },
     "month_high": 1169.199951171875,
     "month_key": "2026-12",
-    "month_low": 1138.0
+    "month_low": 1133.699951171875
   },
   "TATASTEEL": {
     "BC": {
@@ -1801,7 +1801,7 @@
     },
     "month_high": 162.92999267578125,
     "month_key": "2026-12",
-    "month_low": 160.13999938964844
+    "month_low": 159.97000122070312
   },
   "TCS": {
     "BC": {
