@@ -1109,7 +1109,7 @@
   "JSWSTEEL": {
     "BC": {
       "last_alert_month": null,
-      "side": "below"
+      "side": "above"
     },
     "CP": {
       "last_alert_month": null,
@@ -1387,7 +1387,7 @@
     },
     "TC": {
       "last_alert_month": "2026-12",
-      "side": "below"
+      "side": "above"
     },
     "month_high": 1328.699951171875,
     "month_key": "2026-12",
@@ -1512,7 +1512,7 @@
       "last_alert_month": null,
       "side": "below"
     },
-    "month_high": 268.5,
+    "month_high": 268.70001220703125,
     "month_key": "2026-12",
     "month_low": 261.79998779296875
   },
@@ -1596,7 +1596,7 @@
     },
     "month_high": 1838.5,
     "month_key": "2026-12",
-    "month_low": 1742.4000244140625
+    "month_low": 1742.0
   },
   "SBIN": {
     "BC": {
@@ -1810,7 +1810,7 @@
     },
     "CP": {
       "last_alert_month": "2026-12",
-      "side": "below"
+      "side": "above"
     },
     "H3": {
       "last_alert_month": "2026-12",
