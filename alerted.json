@@ -219,7 +219,7 @@
     },
     "L3": {
       "last_alert_month": "2026-12",
-      "side": "below"
+      "side": "above"
     },
     "PrevHigh": {
       "last_alert_month": null,
@@ -391,7 +391,7 @@
     },
     "PrevLow": {
       "last_alert_month": "2026-12",
-      "side": "below"
+      "side": "above"
     },
     "R125": {
       "last_alert_month": null,
@@ -571,7 +571,7 @@
     },
     "month_high": 1393.4000244140625,
     "month_key": "2026-12",
-    "month_low": 1317.5
+    "month_low": 1315.699951171875
   },
   "EICHERMOT": {
     "BC": {
@@ -1109,7 +1109,7 @@
   "JSWSTEEL": {
     "BC": {
       "last_alert_month": null,
-      "side": "below"
+      "side": "above"
     },
     "CP": {
       "last_alert_month": null,
@@ -1465,7 +1465,7 @@
     },
     "S125": {
       "last_alert_month": "2026-12",
-      "side": "below"
+      "side": "above"
     },
     "TC": {
       "last_alert_month": "2026-12",
@@ -1818,7 +1818,7 @@
     },
     "L3": {
       "last_alert_month": "2026-12",
-      "side": "below"
+      "side": "above"
     },
     "PrevHigh": {
       "last_alert_month": "2026-12",
