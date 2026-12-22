@@ -284,7 +284,7 @@
     },
     "month_high": 1890.9000244140625,
     "month_key": "2026-12",
-    "month_low": 1833.4000244140625
+    "month_low": 1833.199951171875
   },
   "BAJFINANCE": {
     "BC": {
@@ -338,7 +338,7 @@
     },
     "H3": {
       "last_alert_month": "2026-12",
-      "side": "above"
+      "side": "below"
     },
     "L3": {
       "last_alert_month": null,
@@ -715,7 +715,7 @@
     },
     "PrevHigh": {
       "last_alert_month": "2026-12",
-      "side": "below"
+      "side": "above"
     },
     "PrevLow": {
       "last_alert_month": null,
@@ -936,7 +936,7 @@
     },
     "TC": {
       "last_alert_month": "2026-12",
-      "side": "below"
+      "side": "above"
     },
     "month_high": 1676.0999755859375,
     "month_key": "2026-12",
@@ -1121,7 +1121,7 @@
     },
     "L3": {
       "last_alert_month": "2026-12",
-      "side": "above"
+      "side": "below"
     },
     "PrevHigh": {
       "last_alert_month": null,
@@ -1801,7 +1801,7 @@
     },
     "month_high": 162.92999267578125,
     "month_key": "2026-12",
-    "month_low": 160.3800048828125
+    "month_low": 160.13999938964844
   },
   "TCS": {
     "BC": {
@@ -1810,7 +1810,7 @@
     },
     "CP": {
       "last_alert_month": "2026-12",
-      "side": "below"
+      "side": "above"
     },
     "H3": {
       "last_alert_month": "2026-12",
@@ -1818,7 +1818,7 @@
     },
     "L3": {
       "last_alert_month": "2026-12",
-      "side": "below"
+      "side": "above"
     },
     "PrevHigh": {
       "last_alert_month": "2026-12",
@@ -1863,7 +1863,7 @@
     },
     "PrevHigh": {
       "last_alert_month": "2026-12",
-      "side": "below"
+      "side": "above"
     },
     "PrevLow": {
       "last_alert_month": null,
@@ -1888,11 +1888,11 @@
   "TITAN": {
     "BC": {
       "last_alert_month": "2026-12",
-      "side": "above"
+      "side": "below"
     },
     "CP": {
       "last_alert_month": null,
-      "side": "above"
+      "side": "below"
     },
     "H3": {
       "last_alert_month": null,
@@ -1920,7 +1920,7 @@
     },
     "TC": {
       "last_alert_month": null,
-      "side": "above"
+      "side": "below"
     },
     "month_high": 4789.7001953125,
     "month_key": "2026-12",
@@ -1965,7 +1965,7 @@
     },
     "month_high": 262.6000061035156,
     "month_key": "2026-12",
-    "month_low": 250.3000030517578
+    "month_low": 250.25
   },
   "TRENT": {
     "BC": {
