@@ -55,7 +55,7 @@
     },
     "L3": {
       "last_alert_month": "2026-12",
-      "side": "below"
+      "side": "above"
     },
     "PrevHigh": {
       "last_alert_month": null,
@@ -202,7 +202,7 @@
     },
     "month_high": 1469.699951171875,
     "month_key": "2026-12",
-    "month_low": 1384.4000244140625
+    "month_low": 1381.5
   },
   "BAJAJ-AUTO": {
     "BC": {
@@ -284,7 +284,7 @@
     },
     "month_high": 1890.9000244140625,
     "month_key": "2026-12",
-    "month_low": 1818.4000244140625
+    "month_low": 1816.4000244140625
   },
   "BAJFINANCE": {
     "BC": {
@@ -325,7 +325,7 @@
     },
     "month_high": 1102.0,
     "month_key": "2026-12",
-    "month_low": 1067.0
+    "month_low": 1064.800048828125
   },
   "BEL": {
     "BC": {
@@ -592,7 +592,7 @@
     },
     "PrevHigh": {
       "last_alert_month": "2026-12",
-      "side": "above"
+      "side": "below"
     },
     "PrevLow": {
       "last_alert_month": null,
@@ -694,7 +694,7 @@
     },
     "month_high": 3166.5,
     "month_key": "2026-12",
-    "month_low": 3073.60009765625
+    "month_low": 3069.10009765625
   },
   "HCLTECH": {
     "BC": {
@@ -817,7 +817,7 @@
     },
     "month_high": 612.75,
     "month_key": "2026-12",
-    "month_low": 583.0499877929688
+    "month_low": 581.6500244140625
   },
   "HINDALCO": {
     "BC": {
@@ -940,7 +940,7 @@
     },
     "month_high": 1676.0999755859375,
     "month_key": "2026-12",
-    "month_low": 1617.9000244140625
+    "month_low": 1617.5999755859375
   },
   "INDIGO": {
     "BC": {
@@ -1104,7 +1104,7 @@
     },
     "month_high": 212.8000030517578,
     "month_key": "2026-12",
-    "month_low": 202.10000610351562
+    "month_low": 201.5
   },
   "JSWSTEEL": {
     "BC": {
@@ -1186,7 +1186,7 @@
     },
     "month_high": 526.5,
     "month_key": "2026-12",
-    "month_low": 513.9500122070312
+    "month_low": 513.3499755859375
   },
   "LT": {
     "BC": {
@@ -1305,7 +1305,7 @@
     },
     "TC": {
       "last_alert_month": "2026-12",
-      "side": "below"
+      "side": "above"
     },
     "month_high": 13706.0,
     "month_key": "2026-12",
@@ -1465,7 +1465,7 @@
     },
     "S125": {
       "last_alert_month": "2026-12",
-      "side": "above"
+      "side": "below"
     },
     "TC": {
       "last_alert_month": "2026-12",
@@ -1596,12 +1596,12 @@
     },
     "month_high": 1838.5,
     "month_key": "2026-12",
-    "month_low": 1750.199951171875
+    "month_low": 1749.0999755859375
   },
   "SBIN": {
     "BC": {
       "last_alert_month": null,
-      "side": "above"
+      "side": "below"
     },
     "CP": {
       "last_alert_month": null,
@@ -1637,7 +1637,7 @@
     },
     "month_high": 1125.199951171875,
     "month_key": "2026-12",
-    "month_low": 1071.9000244140625
+    "month_low": 1070.9000244140625
   },
   "SHRIRAMFIN": {
     "BC": {
@@ -1760,7 +1760,7 @@
     },
     "month_high": 1169.199951171875,
     "month_key": "2026-12",
-    "month_low": 1124.5999755859375
+    "month_low": 1124.199951171875
   },
   "TATASTEEL": {
     "BC": {
