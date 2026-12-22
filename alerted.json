@@ -248,7 +248,7 @@
   "BAJAJFINSV": {
     "BC": {
       "last_alert_month": "2026-12",
-      "side": "above"
+      "side": "below"
     },
     "CP": {
       "last_alert_month": null,
@@ -407,7 +407,7 @@
     },
     "month_high": 2036.9000244140625,
     "month_key": "2026-12",
-    "month_low": 1987.5999755859375
+    "month_low": 1986.0999755859375
   },
   "BSE": {
     "BC": {
@@ -592,7 +592,7 @@
     },
     "PrevHigh": {
       "last_alert_month": "2026-12",
-      "side": "below"
+      "side": "above"
     },
     "PrevLow": {
       "last_alert_month": null,
@@ -1109,7 +1109,7 @@
   "JSWSTEEL": {
     "BC": {
       "last_alert_month": null,
-      "side": "below"
+      "side": "above"
     },
     "CP": {
       "last_alert_month": null,
@@ -1305,7 +1305,7 @@
     },
     "TC": {
       "last_alert_month": "2026-12",
-      "side": "below"
+      "side": "above"
     },
     "month_high": 13706.0,
     "month_key": "2026-12",
@@ -1760,7 +1760,7 @@
     },
     "month_high": 1169.199951171875,
     "month_key": "2026-12",
-    "month_low": 1130.5999755859375
+    "month_low": 1129.0
   },
   "TATASTEEL": {
     "BC": {
