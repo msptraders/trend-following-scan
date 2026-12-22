@@ -79,7 +79,7 @@
     },
     "month_high": 1858.0,
     "month_key": "2026-12",
-    "month_low": 1808.5
+    "month_low": 1799.699951171875
   },
   "APOLLOHOSP": {
     "BC": {
@@ -243,7 +243,7 @@
     },
     "month_high": 10760.0,
     "month_key": "2026-12",
-    "month_low": 10252.0
+    "month_low": 10248.0
   },
   "BAJAJFINSV": {
     "BC": {
@@ -284,7 +284,7 @@
     },
     "month_high": 1890.9000244140625,
     "month_key": "2026-12",
-    "month_low": 1826.699951171875
+    "month_low": 1826.4000244140625
   },
   "BAJFINANCE": {
     "BC": {
@@ -321,7 +321,7 @@
     },
     "TC": {
       "last_alert_month": "2026-12",
-      "side": "above"
+      "side": "below"
     },
     "month_high": 1102.0,
     "month_key": "2026-12",
@@ -813,11 +813,11 @@
     },
     "TC": {
       "last_alert_month": null,
-      "side": "above"
+      "side": "below"
     },
     "month_high": 612.75,
     "month_key": "2026-12",
-    "month_low": 587.7999877929688
+    "month_low": 584.7999877929688
   },
   "HINDALCO": {
     "BC": {
@@ -1104,7 +1104,7 @@
     },
     "month_high": 212.8000030517578,
     "month_key": "2026-12",
-    "month_low": 202.9499969482422
+    "month_low": 202.69000244140625
   },
   "JSWSTEEL": {
     "BC": {
@@ -1305,7 +1305,7 @@
     },
     "TC": {
       "last_alert_month": "2026-12",
-      "side": "below"
+      "side": "above"
     },
     "month_high": 13706.0,
     "month_key": "2026-12",
@@ -1387,7 +1387,7 @@
     },
     "TC": {
       "last_alert_month": "2026-12",
-      "side": "above"
+      "side": "below"
     },
     "month_high": 1328.699951171875,
     "month_key": "2026-12",
@@ -1555,12 +1555,12 @@
     },
     "month_high": 1281.9000244140625,
     "month_key": "2026-12",
-    "month_low": 1226.9000244140625
+    "month_low": 1224.4000244140625
   },
   "SBILIFE": {
     "BC": {
       "last_alert_month": null,
-      "side": "above"
+      "side": "below"
     },
     "CP": {
       "last_alert_month": "2026-12",
@@ -1596,7 +1596,7 @@
     },
     "month_high": 1838.5,
     "month_key": "2026-12",
-    "month_low": 1769.4000244140625
+    "month_low": 1761.300048828125
   },
   "SBIN": {
     "BC": {
@@ -1760,7 +1760,7 @@
     },
     "month_high": 1169.199951171875,
     "month_key": "2026-12",
-    "month_low": 1138.9000244140625
+    "month_low": 1138.800048828125
   },
   "TATASTEEL": {
     "BC": {
@@ -1974,7 +1974,7 @@
     },
     "CP": {
       "last_alert_month": null,
-      "side": "below"
+      "side": "above"
     },
     "H3": {
       "last_alert_month": null,
