@@ -506,7 +506,7 @@
     },
     "L3": {
       "last_alert_month": "2026-12",
-      "side": "above"
+      "side": "below"
     },
     "PrevHigh": {
       "last_alert_month": null,
@@ -731,7 +731,7 @@
     },
     "TC": {
       "last_alert_month": "2026-12",
-      "side": "above"
+      "side": "below"
     },
     "month_high": 1529.5999755859375,
     "month_key": "2026-12",
@@ -1478,7 +1478,7 @@
   "POWERGRID": {
     "BC": {
       "last_alert_month": "2026-12",
-      "side": "above"
+      "side": "below"
     },
     "CP": {
       "last_alert_month": null,
@@ -1596,7 +1596,7 @@
     },
     "month_high": 1838.5,
     "month_key": "2026-12",
-    "month_low": 1736.4000244140625
+    "month_low": 1732.199951171875
   },
   "SBIN": {
     "BC": {
