@@ -125,7 +125,7 @@
   "ASIANPAINT": {
     "BC": {
       "last_alert_month": null,
-      "side": "below"
+      "side": "above"
     },
     "CP": {
       "last_alert_month": null,
@@ -248,7 +248,7 @@
   "BAJAJFINSV": {
     "BC": {
       "last_alert_month": "2026-12",
-      "side": "below"
+      "side": "above"
     },
     "CP": {
       "last_alert_month": null,
@@ -530,7 +530,7 @@
     },
     "month_high": 390.6499938964844,
     "month_key": "2026-12",
-    "month_low": 381.5
+    "month_low": 381.04998779296875
   },
   "DRREDDY": {
     "BC": {
@@ -1922,7 +1922,7 @@
       "last_alert_month": null,
       "side": "above"
     },
-    "month_high": 4816.2998046875,
+    "month_high": 4828.7001953125,
     "month_key": "2026-12",
     "month_low": 4644.60009765625
   },
