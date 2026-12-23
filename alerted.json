@@ -129,7 +129,7 @@
     },
     "CP": {
       "last_alert_month": null,
-      "side": "below"
+      "side": "above"
     },
     "H3": {
       "last_alert_month": "2026-12",
@@ -530,7 +530,7 @@
     },
     "month_high": 390.6499938964844,
     "month_key": "2026-12",
-    "month_low": 380.75
+    "month_low": 380.70001220703125
   },
   "DRREDDY": {
     "BC": {
@@ -1359,7 +1359,7 @@
     },
     "CP": {
       "last_alert_month": null,
-      "side": "below"
+      "side": "above"
     },
     "H3": {
       "last_alert_month": null,
@@ -1949,7 +1949,7 @@
     },
     "PrevLow": {
       "last_alert_month": "2026-12",
-      "side": "below"
+      "side": "above"
     },
     "R125": {
       "last_alert_month": null,
