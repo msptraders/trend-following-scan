@@ -391,7 +391,7 @@
     },
     "PrevLow": {
       "last_alert_month": "2026-12",
-      "side": "above"
+      "side": "below"
     },
     "R125": {
       "last_alert_month": null,
@@ -813,7 +813,7 @@
     },
     "TC": {
       "last_alert_month": null,
-      "side": "below"
+      "side": "above"
     },
     "month_high": 612.75,
     "month_key": "2026-12",
