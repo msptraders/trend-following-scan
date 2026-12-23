@@ -161,7 +161,7 @@
     },
     "month_high": 2621.39990234375,
     "month_key": "2026-12",
-    "month_low": 2485.0
+    "month_low": 2466.89990234375
   },
   "AXISBANK": {
     "BC": {
@@ -338,7 +338,7 @@
     },
     "H3": {
       "last_alert_month": "2026-12",
-      "side": "above"
+      "side": "below"
     },
     "L3": {
       "last_alert_month": null,
@@ -592,7 +592,7 @@
     },
     "PrevHigh": {
       "last_alert_month": "2026-12",
-      "side": "above"
+      "side": "below"
     },
     "PrevLow": {
       "last_alert_month": null,
@@ -776,7 +776,7 @@
     },
     "month_high": 882.0999755859375,
     "month_key": "2026-12",
-    "month_low": 859.5999755859375
+    "month_low": 855.0999755859375
   },
   "HDFCLIFE": {
     "BC": {
@@ -813,7 +813,7 @@
     },
     "TC": {
       "last_alert_month": null,
-      "side": "above"
+      "side": "below"
     },
     "month_high": 612.75,
     "month_key": "2026-12",
@@ -940,7 +940,7 @@
     },
     "month_high": 1676.0999755859375,
     "month_key": "2026-12",
-    "month_low": 1612.699951171875
+    "month_low": 1612.0
   },
   "INDIGO": {
     "BC": {
@@ -949,7 +949,7 @@
     },
     "CP": {
       "last_alert_month": null,
-      "side": "above"
+      "side": "below"
     },
     "H3": {
       "last_alert_month": null,
@@ -981,7 +981,7 @@
     },
     "month_high": 5810.0,
     "month_key": "2026-12",
-    "month_low": 5433.0
+    "month_low": 5414.0
   },
   "INFY": {
     "BC": {
@@ -1305,7 +1305,7 @@
     },
     "TC": {
       "last_alert_month": "2026-12",
-      "side": "above"
+      "side": "below"
     },
     "month_high": 13706.0,
     "month_key": "2026-12",
@@ -1322,7 +1322,7 @@
     },
     "H3": {
       "last_alert_month": "2026-12",
-      "side": "below"
+      "side": "above"
     },
     "L3": {
       "last_alert_month": null,
@@ -1387,7 +1387,7 @@
     },
     "TC": {
       "last_alert_month": "2026-12",
-      "side": "above"
+      "side": "below"
     },
     "month_high": 1328.699951171875,
     "month_key": "2026-12",
@@ -1512,7 +1512,7 @@
       "last_alert_month": null,
       "side": "below"
     },
-    "month_high": 268.70001220703125,
+    "month_high": 269.6499938964844,
     "month_key": "2026-12",
     "month_low": 261.79998779296875
   },
@@ -1596,7 +1596,7 @@
     },
     "month_high": 1838.5,
     "month_key": "2026-12",
-    "month_low": 1742.0
+    "month_low": 1740.300048828125
   },
   "SBIN": {
     "BC": {
