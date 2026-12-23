@@ -63,7 +63,7 @@
     },
     "PrevLow": {
       "last_alert_month": "2026-12",
-      "side": "above"
+      "side": "below"
     },
     "R125": {
       "last_alert_month": null,
@@ -592,7 +592,7 @@
     },
     "PrevHigh": {
       "last_alert_month": "2026-12",
-      "side": "below"
+      "side": "above"
     },
     "PrevLow": {
       "last_alert_month": null,
@@ -1883,7 +1883,7 @@
     },
     "month_high": 964.5,
     "month_key": "2026-12",
-    "month_low": 925.25
+    "month_low": 923.4000244140625
   },
   "TITAN": {
     "BC": {
