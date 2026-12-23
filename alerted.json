@@ -63,7 +63,7 @@
     },
     "PrevLow": {
       "last_alert_month": "2026-12",
-      "side": "below"
+      "side": "above"
     },
     "R125": {
       "last_alert_month": null,
@@ -248,7 +248,7 @@
   "BAJAJFINSV": {
     "BC": {
       "last_alert_month": "2026-12",
-      "side": "below"
+      "side": "above"
     },
     "CP": {
       "last_alert_month": null,
@@ -547,7 +547,7 @@
     },
     "L3": {
       "last_alert_month": "2026-12",
-      "side": "below"
+      "side": "above"
     },
     "PrevHigh": {
       "last_alert_month": "2026-12",
@@ -555,7 +555,7 @@
     },
     "PrevLow": {
       "last_alert_month": null,
-      "side": "below"
+      "side": "above"
     },
     "R125": {
       "last_alert_month": "2026-12",
@@ -592,7 +592,7 @@
     },
     "PrevHigh": {
       "last_alert_month": "2026-12",
-      "side": "below"
+      "side": "above"
     },
     "PrevLow": {
       "last_alert_month": null,
@@ -1322,7 +1322,7 @@
     },
     "H3": {
       "last_alert_month": "2026-12",
-      "side": "below"
+      "side": "above"
     },
     "L3": {
       "last_alert_month": null,
@@ -1922,7 +1922,7 @@
       "last_alert_month": null,
       "side": "above"
     },
-    "month_high": 4807.10009765625,
+    "month_high": 4816.2998046875,
     "month_key": "2026-12",
     "month_low": 4644.60009765625
   },
