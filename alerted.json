@@ -157,7 +157,7 @@
     },
     "TC": {
       "last_alert_month": "2026-12",
-      "side": "below"
+      "side": "above"
     },
     "month_high": 2621.39990234375,
     "month_key": "2026-12",
@@ -1922,7 +1922,7 @@
       "last_alert_month": null,
       "side": "above"
     },
-    "month_high": 4840.39990234375,
+    "month_high": 4847.0,
     "month_key": "2026-12",
     "month_low": 4644.60009765625
   },
