@@ -981,7 +981,7 @@
     },
     "month_high": 5810.0,
     "month_key": "2026-12",
-    "month_low": 5344.0
+    "month_low": 5333.5
   },
   "INFY": {
     "BC": {
@@ -1059,7 +1059,7 @@
     },
     "TC": {
       "last_alert_month": "2026-12",
-      "side": "below"
+      "side": "above"
     },
     "month_high": 305.6499938964844,
     "month_key": "2026-12",
@@ -1109,7 +1109,7 @@
   "JSWSTEEL": {
     "BC": {
       "last_alert_month": null,
-      "side": "above"
+      "side": "below"
     },
     "CP": {
       "last_alert_month": null,
@@ -1512,7 +1512,7 @@
       "last_alert_month": null,
       "side": "below"
     },
-    "month_high": 269.6499938964844,
+    "month_high": 270.6000061035156,
     "month_key": "2026-12",
     "month_low": 261.79998779296875
   },
@@ -1810,7 +1810,7 @@
     },
     "CP": {
       "last_alert_month": "2026-12",
-      "side": "above"
+      "side": "below"
     },
     "H3": {
       "last_alert_month": "2026-12",
@@ -1883,7 +1883,7 @@
     },
     "month_high": 964.5,
     "month_key": "2026-12",
-    "month_low": 928.2000122070312
+    "month_low": 925.25
   },
   "TITAN": {
     "BC": {
@@ -1974,7 +1974,7 @@
     },
     "CP": {
       "last_alert_month": null,
-      "side": "above"
+      "side": "below"
     },
     "H3": {
       "last_alert_month": null,
