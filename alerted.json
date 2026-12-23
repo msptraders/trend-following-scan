@@ -592,7 +592,7 @@
     },
     "PrevHigh": {
       "last_alert_month": "2026-12",
-      "side": "above"
+      "side": "below"
     },
     "PrevLow": {
       "last_alert_month": null,
@@ -776,7 +776,7 @@
     },
     "month_high": 882.0999755859375,
     "month_key": "2026-12",
-    "month_low": 855.0999755859375
+    "month_low": 854.4500122070312
   },
   "HDFCLIFE": {
     "BC": {
@@ -1186,7 +1186,7 @@
     },
     "month_high": 526.5,
     "month_key": "2026-12",
-    "month_low": 511.0
+    "month_low": 509.20001220703125
   },
   "LT": {
     "BC": {
@@ -1309,7 +1309,7 @@
     },
     "month_high": 13706.0,
     "month_key": "2026-12",
-    "month_low": 13321.0
+    "month_low": 13320.0
   },
   "MAXHEALTH": {
     "BC": {
@@ -1818,7 +1818,7 @@
     },
     "L3": {
       "last_alert_month": "2026-12",
-      "side": "below"
+      "side": "above"
     },
     "PrevHigh": {
       "last_alert_month": "2026-12",
@@ -1982,7 +1982,7 @@
     },
     "L3": {
       "last_alert_month": "2026-12",
-      "side": "above"
+      "side": "below"
     },
     "PrevHigh": {
       "last_alert_month": null,
