@@ -366,7 +366,7 @@
     },
     "month_high": 428.20001220703125,
     "month_key": "2026-12",
-    "month_low": 419.5
+    "month_low": 419.0
   },
   "BHARTIARTL": {
     "BC": {
@@ -391,7 +391,7 @@
     },
     "PrevLow": {
       "last_alert_month": "2026-12",
-      "side": "below"
+      "side": "above"
     },
     "R125": {
       "last_alert_month": null,
@@ -592,7 +592,7 @@
     },
     "PrevHigh": {
       "last_alert_month": "2026-12",
-      "side": "above"
+      "side": "below"
     },
     "PrevLow": {
       "last_alert_month": null,
@@ -981,7 +981,7 @@
     },
     "month_high": 5810.0,
     "month_key": "2026-12",
-    "month_low": 5332.0
+    "month_low": 5330.5
   },
   "INFY": {
     "BC": {
@@ -1121,7 +1121,7 @@
     },
     "L3": {
       "last_alert_month": "2026-12",
-      "side": "above"
+      "side": "below"
     },
     "PrevHigh": {
       "last_alert_month": null,
@@ -1387,7 +1387,7 @@
     },
     "TC": {
       "last_alert_month": "2026-12",
-      "side": "above"
+      "side": "below"
     },
     "month_high": 1328.699951171875,
     "month_key": "2026-12",
@@ -1818,7 +1818,7 @@
     },
     "L3": {
       "last_alert_month": "2026-12",
-      "side": "below"
+      "side": "above"
     },
     "PrevHigh": {
       "last_alert_month": "2026-12",
