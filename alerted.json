@@ -50,7 +50,7 @@
     "levels_quarter_key": "2026-Q4",
     "quarter_high": 1249.0999755859375,
     "quarter_key": "2026-Q4",
-    "quarter_low": 1235.0999755859375
+    "quarter_low": 1233.5
   },
   "ABB": {
     "BC": {
@@ -101,7 +101,7 @@
       "TC": 6939.310376623961
     },
     "levels_quarter_key": "2026-Q4",
-    "quarter_high": 7571.0,
+    "quarter_high": 7575.0,
     "quarter_key": "2026-Q4",
     "quarter_low": 7539.5
   },
@@ -578,7 +578,7 @@
       "TC": 6898.583333333334
     },
     "levels_quarter_key": "2026-Q4",
-    "quarter_high": 6349.0,
+    "quarter_high": 6354.0,
     "quarter_key": "2026-Q4",
     "quarter_low": 6340.5
   },
@@ -3071,7 +3071,7 @@
     "levels_quarter_key": "2026-Q4",
     "quarter_high": 5261.0,
     "quarter_key": "2026-Q4",
-    "quarter_low": 5219.0
+    "quarter_low": 5213.7001953125
   },
   "DELHIVERY": {
     "BC": {
@@ -3334,7 +3334,7 @@
       "TC": 3871.716634114583
     },
     "levels_quarter_key": "2026-Q4",
-    "quarter_high": 3422.89990234375,
+    "quarter_high": 3430.0,
     "quarter_key": "2026-Q4",
     "quarter_low": 3413.39990234375
   },
@@ -3970,7 +3970,7 @@
       "TC": 1719.5666707356772
     },
     "levels_quarter_key": "2026-Q4",
-    "quarter_high": 1787.199951171875,
+    "quarter_high": 1787.5999755859375,
     "quarter_key": "2026-Q4",
     "quarter_low": 1780.0999755859375
   },
@@ -4343,7 +4343,7 @@
     "levels_quarter_key": "2026-Q4",
     "quarter_high": 861.0,
     "quarter_key": "2026-Q4",
-    "quarter_low": 857.5
+    "quarter_low": 857.4000244140625
   },
   "HDFCLIFE": {
     "BC": {
@@ -4625,7 +4625,7 @@
     },
     "L3": {
       "last_alert_quarter": "2026-Q4",
-      "side": "below"
+      "side": "above"
     },
     "PrevHigh": {
       "last_alert_quarter": null,
@@ -4871,7 +4871,7 @@
       "TC": 458.25832621256507
     },
     "levels_quarter_key": "2026-Q4",
-    "quarter_high": 448.8999938964844,
+    "quarter_high": 448.95001220703125,
     "quarter_key": "2026-Q4",
     "quarter_low": 447.45001220703125
   },
@@ -5933,7 +5933,7 @@
     "levels_quarter_key": "2026-Q4",
     "quarter_high": 3530.60009765625,
     "quarter_key": "2026-Q4",
-    "quarter_low": 3516.800048828125
+    "quarter_low": 3513.300048828125
   },
   "KFINTECH": {
     "BC": {
@@ -6092,7 +6092,7 @@
     "levels_quarter_key": "2026-Q4",
     "quarter_high": 553.6500244140625,
     "quarter_key": "2026-Q4",
-    "quarter_low": 545.7999877929688
+    "quarter_low": 545.5
   },
   "LAURUSLABS": {
     "BC": {
@@ -6196,7 +6196,7 @@
       "TC": 530.9416809082031
     },
     "levels_quarter_key": "2026-Q4",
-    "quarter_high": 572.0,
+    "quarter_high": 572.2000122070312,
     "quarter_key": "2026-Q4",
     "quarter_low": 560.7999877929688
   },
@@ -6357,7 +6357,7 @@
     "levels_quarter_key": "2026-Q4",
     "quarter_high": 4233.7001953125,
     "quarter_key": "2026-Q4",
-    "quarter_low": 4224.60009765625
+    "quarter_low": 4220.0
   },
   "LTF": {
     "BC": {
@@ -6781,7 +6781,7 @@
     "levels_quarter_key": "2026-Q4",
     "quarter_high": 13282.0,
     "quarter_key": "2026-Q4",
-    "quarter_low": 13212.0
+    "quarter_low": 13208.0
   },
   "MAXHEALTH": {
     "BC": {
@@ -7680,7 +7680,7 @@
       "TC": 324.4874325367533
     },
     "levels_quarter_key": "2026-Q4",
-    "quarter_high": 315.20001220703125,
+    "quarter_high": 315.6000061035156,
     "quarter_key": "2026-Q4",
     "quarter_low": 314.5
   },
@@ -7733,7 +7733,7 @@
       "TC": 322.52499898274743
     },
     "levels_quarter_key": "2026-Q4",
-    "quarter_high": 375.5,
+    "quarter_high": 375.54998779296875,
     "quarter_key": "2026-Q4",
     "quarter_low": 374.1000061035156
   },
@@ -7786,7 +7786,7 @@
       "TC": 1782.620254171483
     },
     "levels_quarter_key": "2026-Q4",
-    "quarter_high": 1761.5,
+    "quarter_high": 1767.0,
     "quarter_key": "2026-Q4",
     "quarter_low": 1753.0
   },
@@ -8051,7 +8051,7 @@
       "TC": 364.3140622626215
     },
     "levels_quarter_key": "2026-Q4",
-    "quarter_high": 298.3500061035156,
+    "quarter_high": 298.70001220703125,
     "quarter_key": "2026-Q4",
     "quarter_low": 296.1000061035156
   },
@@ -8263,7 +8263,7 @@
       "TC": 337.79488807452867
     },
     "levels_quarter_key": "2026-Q4",
-    "quarter_high": 304.6499938964844,
+    "quarter_high": 305.3999938964844,
     "quarter_key": "2026-Q4",
     "quarter_low": 302.20001220703125
   },
@@ -9323,7 +9323,7 @@
       "TC": 594.2083231608074
     },
     "levels_quarter_key": "2026-Q4",
-    "quarter_high": 538.0999755859375,
+    "quarter_high": 539.0,
     "quarter_key": "2026-Q4",
     "quarter_low": 535.5
   },
@@ -10120,7 +10120,7 @@
     "levels_quarter_key": "2026-Q4",
     "quarter_high": 3779.89990234375,
     "quarter_key": "2026-Q4",
-    "quarter_low": 3731.300048828125
+    "quarter_low": 3730.60009765625
   },
   "TATAPOWER": {
     "BC": {
@@ -10544,7 +10544,7 @@
     "levels_quarter_key": "2026-Q4",
     "quarter_high": 5135.0,
     "quarter_key": "2026-Q4",
-    "quarter_low": 5115.0
+    "quarter_low": 5108.5
   },
   "TRENT": {
     "BC": {
@@ -10650,7 +10650,7 @@
     "levels_quarter_key": "2026-Q4",
     "quarter_high": 4248.89990234375,
     "quarter_key": "2026-Q4",
-    "quarter_low": 4238.39990234375
+    "quarter_low": 4238.0
   },
   "UJJIVANSFB": {
     "BC": {
