@@ -366,7 +366,7 @@
     },
     "month_high": 428.20001220703125,
     "month_key": "2026-12",
-    "month_low": 414.45001220703125
+    "month_low": 414.1499938964844
   },
   "BHARTIARTL": {
     "BC": {
@@ -506,7 +506,7 @@
     },
     "L3": {
       "last_alert_month": "2026-12",
-      "side": "above"
+      "side": "below"
     },
     "PrevHigh": {
       "last_alert_month": null,
@@ -735,7 +735,7 @@
     },
     "month_high": 1529.5999755859375,
     "month_key": "2026-12",
-    "month_low": 1392.0
+    "month_low": 1391.9000244140625
   },
   "HDFCBANK": {
     "BC": {
@@ -899,7 +899,7 @@
     },
     "month_high": 2191.0,
     "month_key": "2026-12",
-    "month_low": 2126.699951171875
+    "month_low": 2123.699951171875
   },
   "ICICIBANK": {
     "BC": {
@@ -1109,7 +1109,7 @@
   "JSWSTEEL": {
     "BC": {
       "last_alert_month": null,
-      "side": "above"
+      "side": "below"
     },
     "CP": {
       "last_alert_month": null,
@@ -1465,7 +1465,7 @@
     },
     "S125": {
       "last_alert_month": "2026-12",
-      "side": "below"
+      "side": "above"
     },
     "TC": {
       "last_alert_month": "2026-12",
@@ -1478,7 +1478,7 @@
   "POWERGRID": {
     "BC": {
       "last_alert_month": "2026-12",
-      "side": "above"
+      "side": "below"
     },
     "CP": {
       "last_alert_month": null,
