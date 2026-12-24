@@ -6,10 +6,12 @@ from zoneinfo import ZoneInfo
 
 import requests
 import yfinance as yf
+import pandas as pd
 
 DISCORD_WEBHOOK = os.getenv("DISCORD_WEBHOOK", "")
 IST = ZoneInfo("Asia/Kolkata")
-MONTH_KEY = datetime.now(IST).strftime("%Y-%m")
+now = datetime.now(IST)
+QUARTER_KEY = f"{now.year}-Q{(now.month - 1) // 3 + 1}"
 
 # F&O stocks, sector-wise final list, December 2026. 216 stocks, no indices.
 WATCHLIST = [
@@ -80,23 +82,37 @@ def calculate_levels(prev_high, prev_low, prev_close):
         "L3": prev_close - price_range * 1.1 / 4,
     }
 
-def get_monthly_levels(symbol):
-    history = yf.Ticker(f"{symbol}.NS").history(period="5mo", interval="1mo")
-    if len(history) < 2:
+def get_quarterly_levels(symbol):
+    # Fetch monthly history and select the three completed months in the
+    # previous calendar quarter; do not use interval="3mo".
+    history = yf.Ticker(f"{symbol}.NS").history(period="12mo", interval="1mo")
+    if history.empty:
         return None
-
-    last_bar = history.index[-1]
     now = datetime.now(IST)
-    if last_bar.year == now.year and last_bar.month == now.month:
-        previous_month = history.iloc[-2]
+    active_quarter = (now.month - 1) // 3 + 1
+    if active_quarter == 1:
+        previous_year, previous_quarter = now.year - 1, 4
     else:
-        previous_month = history.iloc[-1]
-
-    return calculate_levels(
-        float(previous_month["High"]),
-        float(previous_month["Low"]),
-        float(previous_month["Close"]),
-    )
+        previous_year, previous_quarter = now.year, active_quarter - 1
+    selected_periods = {
+        (previous_quarter - 1) * 3 + 1,
+        (previous_quarter - 1) * 3 + 2,
+        (previous_quarter - 1) * 3 + 3,
+    }
+    selected = history[
+        (history.index.year == previous_year)
+        & (history.index.month.isin(selected_periods))
+    ].sort_index()
+    if len(selected) != 3:
+        print(
+            f"Quarterly history incomplete for {symbol}: "
+            f"expected {previous_year}-Q{previous_quarter}, got {len(selected)} rows"
+        )
+        return None
+    prev_quarter_high = float(selected["High"].max())
+    prev_quarter_low = float(selected["Low"].min())
+    prev_quarter_close = float(selected["Close"].iloc[-1])
+    return calculate_levels(prev_quarter_high, prev_quarter_low, prev_quarter_close)
 
 def get_live_price(symbol):
     history = yf.Ticker(f"{symbol}.NS").history(period="1d", interval="1m")
@@ -105,7 +121,7 @@ def get_live_price(symbol):
     return float(history["Close"].iloc[-1])
 
 def send_alert(symbol, level, direction):
-    title = f"{symbol} has tested monthly {level}."
+    title = f"{symbol} has tested quarterly {level}."
     embed = {
         "title": title,
         "color": 0x2ECC71 if direction == "UP" else 0xE74C3C,
@@ -126,111 +142,131 @@ def load_state():
     except (OSError, json.JSONDecodeError):
         return {}
 
+def get_batch_live_prices():
+    """Fetch one-minute live prices for the full watchlist in one request."""
+    tickers = [f"{symbol}.NS" for symbol in WATCHLIST]
+    try:
+        data = yf.download(
+            tickers=tickers, period="1d", interval="1m",
+            group_by="ticker", threads=True, progress=False,
+        )
+    except Exception as error:
+        print(f"Batch live-price download failed: {error}")
+        return {}
+    prices = {}
+    if data is None or data.empty:
+        return prices
+    for symbol, ticker in zip(WATCHLIST, tickers):
+        try:
+            if not isinstance(data.columns, pd.MultiIndex):
+                continue
+            if ticker not in data.columns.get_level_values(0):
+                continue
+            close = data[ticker]["Close"].dropna()
+            if not close.empty:
+                prices[symbol] = float(close.iloc[-1])
+        except (KeyError, TypeError, ValueError, IndexError):
+            continue
+    return prices
+
+
 def main():
     state = load_state()
-
+    batch_prices = get_batch_live_prices()
     for symbol in WATCHLIST:
         try:
-            levels = get_monthly_levels(symbol)
-            if not levels:
-                print(f"No monthly data for {symbol}")
-                continue
+            symbol_state = state.get(symbol, {})
+            levels = symbol_state.get("levels")
+            if not levels or symbol_state.get("levels_quarter_key") != QUARTER_KEY:
+                levels = get_quarterly_levels(symbol)
+                time.sleep(0.3)
+                if not levels:
+                    print(f"No quarterly data for {symbol}")
+                    continue
+                symbol_state["levels"] = levels
+                symbol_state["levels_quarter_key"] = QUARTER_KEY
 
-            live_price = get_live_price(symbol)
+            live_price = batch_prices.get(symbol)
+            if live_price is None:
+                live_price = get_live_price(symbol)
+                time.sleep(0.3)
             if live_price is None:
                 print(f"No live price for {symbol}")
                 continue
 
-            symbol_state = state.get(symbol, {})
-
-            # Track the developing monthly high/low. Reset when the calendar
-            # month changes or when older state has no stored extrema.
-            stored_month_key = symbol_state.get("month_key")
+            stored_quarter_key = symbol_state.get("quarter_key")
             if (
-                stored_month_key != MONTH_KEY
-                or symbol_state.get("month_high") is None
-                or symbol_state.get("month_low") is None
+                stored_quarter_key != QUARTER_KEY
+                or symbol_state.get("quarter_high") is None
+                or symbol_state.get("quarter_low") is None
             ):
-                month_high = live_price
-                month_low = live_price
+                quarter_high = live_price
+                quarter_low = live_price
             else:
-                # Use the prior stored extrema for this run's mute checks.
-                # The current live price is incorporated after all checks.
-                month_high = float(symbol_state["month_high"])
-                month_low = float(symbol_state["month_low"])
+                quarter_high = float(symbol_state["quarter_high"])
+                quarter_low = float(symbol_state["quarter_low"])
 
-            # If any CPR level has alerted this month, all other CPR levels
-            # remain muted for this stock until the next calendar month.
             cpr_hit = next(
                 (
                     level for level in CPR_GROUP
-                    if symbol_state.get(level, {}).get("last_alert_month") == MONTH_KEY
+                    if symbol_state.get(level, {}).get("last_alert_quarter") == QUARTER_KEY
                 ),
                 None,
             )
-
             for level in ALL_LEVELS:
                 level_price = levels[level]
                 level_state = symbol_state.get(level, {})
                 previous_side = level_state.get("side")
-                last_alert_month = level_state.get("last_alert_month")
+                last_alert_quarter = level_state.get("last_alert_quarter")
                 current_side = "above" if live_price >= level_price else "below"
-
-                # First observation establishes a baseline; it does not alert.
                 if previous_side is None:
                     symbol_state[level] = {
                         "side": current_side,
-                        "last_alert_month": last_alert_month,
+                        "last_alert_quarter": last_alert_quarter,
                     }
                     continue
-
                 if current_side != previous_side:
-                    if level == "PrevLow" and month_high >= min(
+                    if level == "PrevLow" and quarter_high >= min(
                         levels["TC"], levels["BC"], levels["CP"]
                     ):
-                        print(f"{symbol} PrevLow: muted; month high already touched CPR in {MONTH_KEY}")
-                    elif level == "PrevHigh" and month_low <= max(
+                        print(f"{symbol} PrevLow: muted; quarter high already touched CPR in {QUARTER_KEY}")
+                    elif level == "PrevHigh" and quarter_low <= max(
                         levels["TC"], levels["BC"], levels["CP"]
                     ):
-                        print(f"{symbol} PrevHigh: muted; month low already touched CPR in {MONTH_KEY}")
-                    elif last_alert_month == MONTH_KEY:
-                        print(f"{symbol} {level}: already alerted in {MONTH_KEY}")
+                        print(f"{symbol} PrevHigh: muted; quarter low already touched CPR in {QUARTER_KEY}")
+                    elif last_alert_quarter == QUARTER_KEY:
+                        print(f"{symbol} {level}: already alerted in {QUARTER_KEY}")
                     elif level in CPR_GROUP and cpr_hit is not None:
-                        print(f"{symbol} {level}: muted; CPR {cpr_hit} already alerted in {MONTH_KEY}")
+                        print(f"{symbol} {level}: muted; CPR {cpr_hit} already alerted in {QUARTER_KEY}")
                     else:
                         direction = "UP" if current_side == "above" else "DOWN"
                         send_alert(symbol, level, direction)
-                        last_alert_month = MONTH_KEY
+                        last_alert_quarter = QUARTER_KEY
                         if level in CPR_GROUP:
                             cpr_hit = level
-
                 symbol_state[level] = {
                     "side": current_side,
-                    "last_alert_month": last_alert_month,
+                    "last_alert_quarter": last_alert_quarter,
                 }
 
-            # Update developing monthly extrema only after all level checks.
-            month_high = max(month_high, live_price)
-            month_low = min(month_low, live_price)
-
+            quarter_high = max(quarter_high, live_price)
+            quarter_low = min(quarter_low, live_price)
             new_symbol_state = {
                 level: symbol_state[level]
-                for level in ALL_LEVELS
-                if level in symbol_state
+                for level in ALL_LEVELS if level in symbol_state
             }
-            new_symbol_state["month_high"] = month_high
-            new_symbol_state["month_low"] = month_low
-            new_symbol_state["month_key"] = MONTH_KEY
+            new_symbol_state["levels"] = levels
+            new_symbol_state["levels_quarter_key"] = QUARTER_KEY
+            new_symbol_state["quarter_high"] = quarter_high
+            new_symbol_state["quarter_low"] = quarter_low
+            new_symbol_state["quarter_key"] = QUARTER_KEY
             state[symbol] = new_symbol_state
-            time.sleep(0.3)
-
         except Exception as error:
             print(f"Error scanning {symbol}: {error}")
 
     with open(STATE_FILE, "w", encoding="utf-8") as state_file:
         json.dump(state, state_file, indent=2, sort_keys=True)
-
-    print(f"Trend Following Scan complete: {MONTH_KEY} IST")
+    print(f"Trend Following Scan complete: {QUARTER_KEY} IST")
 
 if __name__ == "__main__":
     main()
