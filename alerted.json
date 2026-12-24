@@ -79,7 +79,7 @@
     },
     "month_high": 1858.0,
     "month_key": "2026-12",
-    "month_low": 1799.199951171875
+    "month_low": 1791.0
   },
   "APOLLOHOSP": {
     "BC": {
@@ -219,7 +219,7 @@
     },
     "L3": {
       "last_alert_month": "2026-12",
-      "side": "below"
+      "side": "above"
     },
     "PrevHigh": {
       "last_alert_month": null,
@@ -555,7 +555,7 @@
     },
     "PrevLow": {
       "last_alert_month": null,
-      "side": "below"
+      "side": "above"
     },
     "R125": {
       "last_alert_month": "2026-12",
@@ -735,7 +735,7 @@
     },
     "month_high": 1529.5999755859375,
     "month_key": "2026-12",
-    "month_low": 1411.5
+    "month_low": 1408.4000244140625
   },
   "HDFCBANK": {
     "BC": {
@@ -813,7 +813,7 @@
     },
     "TC": {
       "last_alert_month": null,
-      "side": "above"
+      "side": "below"
     },
     "month_high": 612.75,
     "month_key": "2026-12",
@@ -899,7 +899,7 @@
     },
     "month_high": 2191.0,
     "month_key": "2026-12",
-    "month_low": 2137.39990234375
+    "month_low": 2129.0
   },
   "ICICIBANK": {
     "BC": {
@@ -1309,7 +1309,7 @@
     },
     "month_high": 13706.0,
     "month_key": "2026-12",
-    "month_low": 13320.0
+    "month_low": 13316.0
   },
   "MAXHEALTH": {
     "BC": {
@@ -1391,7 +1391,7 @@
     },
     "month_high": 1328.699951171875,
     "month_key": "2026-12",
-    "month_low": 1281.4000244140625
+    "month_low": 1279.300048828125
   },
   "NTPC": {
     "BC": {
