@@ -366,7 +366,7 @@
     },
     "month_high": 428.20001220703125,
     "month_key": "2026-12",
-    "month_low": 414.5
+    "month_low": 414.45001220703125
   },
   "BHARTIARTL": {
     "BC": {
@@ -407,7 +407,7 @@
     },
     "month_high": 2036.9000244140625,
     "month_key": "2026-12",
-    "month_low": 1933.4000244140625
+    "month_low": 1932.0999755859375
   },
   "BSE": {
     "BC": {
@@ -899,7 +899,7 @@
     },
     "month_high": 2191.0,
     "month_key": "2026-12",
-    "month_low": 2127.60009765625
+    "month_low": 2126.699951171875
   },
   "ICICIBANK": {
     "BC": {
@@ -1359,7 +1359,7 @@
     },
     "CP": {
       "last_alert_month": null,
-      "side": "above"
+      "side": "below"
     },
     "H3": {
       "last_alert_month": null,
@@ -1465,7 +1465,7 @@
     },
     "S125": {
       "last_alert_month": "2026-12",
-      "side": "above"
+      "side": "below"
     },
     "TC": {
       "last_alert_month": "2026-12",
@@ -1982,7 +1982,7 @@
     },
     "L3": {
       "last_alert_month": "2026-12",
-      "side": "below"
+      "side": "above"
     },
     "PrevHigh": {
       "last_alert_month": null,
