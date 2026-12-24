@@ -407,7 +407,7 @@
     },
     "month_high": 2036.9000244140625,
     "month_key": "2026-12",
-    "month_low": 1934.5
+    "month_low": 1933.4000244140625
   },
   "BSE": {
     "BC": {
@@ -813,7 +813,7 @@
     },
     "TC": {
       "last_alert_month": null,
-      "side": "above"
+      "side": "below"
     },
     "month_high": 612.75,
     "month_key": "2026-12",
@@ -899,7 +899,7 @@
     },
     "month_high": 2191.0,
     "month_key": "2026-12",
-    "month_low": 2128.60009765625
+    "month_low": 2127.60009765625
   },
   "ICICIBANK": {
     "BC": {
@@ -1113,7 +1113,7 @@
     },
     "CP": {
       "last_alert_month": null,
-      "side": "above"
+      "side": "below"
     },
     "H3": {
       "last_alert_month": null,
@@ -1309,7 +1309,7 @@
     },
     "month_high": 13706.0,
     "month_key": "2026-12",
-    "month_low": 13316.0
+    "month_low": 13310.0
   },
   "MAXHEALTH": {
     "BC": {
@@ -1465,7 +1465,7 @@
     },
     "S125": {
       "last_alert_month": "2026-12",
-      "side": "below"
+      "side": "above"
     },
     "TC": {
       "last_alert_month": "2026-12",
