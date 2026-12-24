@@ -79,7 +79,7 @@
     },
     "month_high": 1858.0,
     "month_key": "2026-12",
-    "month_low": 1791.0
+    "month_low": 1785.0
   },
   "APOLLOHOSP": {
     "BC": {
@@ -735,7 +735,7 @@
     },
     "month_high": 1529.5999755859375,
     "month_key": "2026-12",
-    "month_low": 1408.4000244140625
+    "month_low": 1407.9000244140625
   },
   "HDFCBANK": {
     "BC": {
@@ -813,7 +813,7 @@
     },
     "TC": {
       "last_alert_month": null,
-      "side": "above"
+      "side": "below"
     },
     "month_high": 612.75,
     "month_key": "2026-12",
@@ -1113,7 +1113,7 @@
     },
     "CP": {
       "last_alert_month": null,
-      "side": "above"
+      "side": "below"
     },
     "H3": {
       "last_alert_month": null,
@@ -1391,7 +1391,7 @@
     },
     "month_high": 1328.699951171875,
     "month_key": "2026-12",
-    "month_low": 1279.300048828125
+    "month_low": 1278.0
   },
   "NTPC": {
     "BC": {
@@ -1801,7 +1801,7 @@
     },
     "month_high": 162.92999267578125,
     "month_key": "2026-12",
-    "month_low": 158.85000610351562
+    "month_low": 158.7899932861328
   },
   "TCS": {
     "BC": {
@@ -1883,7 +1883,7 @@
     },
     "month_high": 964.5,
     "month_key": "2026-12",
-    "month_low": 905.5499877929688
+    "month_low": 901.0
   },
   "TITAN": {
     "BC": {
