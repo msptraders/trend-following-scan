@@ -407,7 +407,7 @@
     },
     "month_high": 2036.9000244140625,
     "month_key": "2026-12",
-    "month_low": 1938.5999755859375
+    "month_low": 1938.0
   },
   "BSE": {
     "BC": {
@@ -506,7 +506,7 @@
     },
     "L3": {
       "last_alert_month": "2026-12",
-      "side": "above"
+      "side": "below"
     },
     "PrevHigh": {
       "last_alert_month": null,
@@ -813,7 +813,7 @@
     },
     "TC": {
       "last_alert_month": null,
-      "side": "below"
+      "side": "above"
     },
     "month_high": 612.75,
     "month_key": "2026-12",
@@ -1883,7 +1883,7 @@
     },
     "month_high": 964.5,
     "month_key": "2026-12",
-    "month_low": 907.5999755859375
+    "month_low": 905.5499877929688
   },
   "TITAN": {
     "BC": {
