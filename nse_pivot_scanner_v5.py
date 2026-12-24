@@ -83,8 +83,8 @@ def calculate_levels(prev_high, prev_low, prev_close):
     }
 
 def get_quarterly_levels(symbol):
-    # Fetch monthly history and select the three completed months in the
-    # previous calendar quarter; do not use interval="3mo".
+    # Fetch one-month bars and select the three completed bars in the
+    # previous calendar quarter using calendar dates.
     history = yf.Ticker(f"{symbol}.NS").history(period="12mo", interval="1mo")
     if history.empty:
         return None
