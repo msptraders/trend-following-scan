@@ -407,7 +407,7 @@
     },
     "month_high": 2036.9000244140625,
     "month_key": "2026-12",
-    "month_low": 1946.5999755859375
+    "month_low": 1938.5999755859375
   },
   "BSE": {
     "BC": {
@@ -735,7 +735,7 @@
     },
     "month_high": 1529.5999755859375,
     "month_key": "2026-12",
-    "month_low": 1413.0
+    "month_low": 1411.5
   },
   "HDFCBANK": {
     "BC": {
@@ -1113,7 +1113,7 @@
     },
     "CP": {
       "last_alert_month": null,
-      "side": "below"
+      "side": "above"
     },
     "H3": {
       "last_alert_month": null,
@@ -1883,7 +1883,7 @@
     },
     "month_high": 964.5,
     "month_key": "2026-12",
-    "month_low": 910.0
+    "month_low": 907.5999755859375
   },
   "TITAN": {
     "BC": {
