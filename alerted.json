@@ -988,7 +988,7 @@
     },
     "TC": {
       "last_alert_quarter": "2026-Q4",
-      "side": "above"
+      "side": "below"
     },
     "levels": {
       "BC": 2616.3143591842368,
@@ -2064,7 +2064,7 @@
     "levels_quarter_key": "2026-Q4",
     "quarter_high": 292.8999938964844,
     "quarter_key": "2026-Q4",
-    "quarter_low": 290.45001220703125
+    "quarter_low": 290.3999938964844
   },
   "BRITANNIA": {
     "BC": {
@@ -3124,7 +3124,7 @@
     "levels_quarter_key": "2026-Q4",
     "quarter_high": 462.1000061035156,
     "quarter_key": "2026-Q4",
-    "quarter_low": 456.20001220703125
+    "quarter_low": 454.54998779296875
   },
   "DIVISLAB": {
     "BC": {
@@ -5191,7 +5191,7 @@
     "levels_quarter_key": "2026-Q4",
     "quarter_high": 1023.3499755859375,
     "quarter_key": "2026-Q4",
-    "quarter_low": 999.75
+    "quarter_low": 998.5999755859375
   },
   "INDUSTOWER": {
     "BC": {
@@ -5825,7 +5825,7 @@
       "TC": 324.44165547688806
     },
     "levels_quarter_key": "2026-Q4",
-    "quarter_high": 311.5,
+    "quarter_high": 311.54998779296875,
     "quarter_key": "2026-Q4",
     "quarter_low": 304.1000061035156
   },
@@ -5878,7 +5878,7 @@
       "TC": 3542.149983723958
     },
     "levels_quarter_key": "2026-Q4",
-    "quarter_high": 2707.0,
+    "quarter_high": 2720.89990234375,
     "quarter_key": "2026-Q4",
     "quarter_low": 2655.0
   },
@@ -5933,7 +5933,7 @@
     "levels_quarter_key": "2026-Q4",
     "quarter_high": 3530.60009765625,
     "quarter_key": "2026-Q4",
-    "quarter_low": 3479.39990234375
+    "quarter_low": 3478.0
   },
   "KFINTECH": {
     "BC": {
@@ -6463,7 +6463,7 @@
     "levels_quarter_key": "2026-Q4",
     "quarter_high": 2129.699951171875,
     "quarter_key": "2026-Q4",
-    "quarter_low": 2098.0
+    "quarter_low": 2093.0
   },
   "M&M": {
     "BC": {
@@ -6993,7 +6993,7 @@
     "levels_quarter_key": "2026-Q4",
     "quarter_high": 1427.5999755859375,
     "quarter_key": "2026-Q4",
-    "quarter_low": 1405.0
+    "quarter_low": 1404.5
   },
   "MOTHERSON": {
     "BC": {
@@ -7892,7 +7892,7 @@
       "TC": 446.1291137025995
     },
     "levels_quarter_key": "2026-Q4",
-    "quarter_high": 416.8500061035156,
+    "quarter_high": 416.95001220703125,
     "quarter_key": "2026-Q4",
     "quarter_low": 413.79998779296875
   },
@@ -8157,7 +8157,7 @@
       "TC": 5222.950032552084
     },
     "levels_quarter_key": "2026-Q4",
-    "quarter_high": 6063.0,
+    "quarter_high": 6068.0,
     "quarter_key": "2026-Q4",
     "quarter_low": 5990.0
   },
@@ -8274,7 +8274,7 @@
     },
     "CP": {
       "last_alert_quarter": "2026-Q4",
-      "side": "below"
+      "side": "above"
     },
     "H3": {
       "last_alert_quarter": "2026-Q4",
@@ -8740,7 +8740,7 @@
       "TC": 262.64773809351345
     },
     "levels_quarter_key": "2026-Q4",
-    "quarter_high": 266.95001220703125,
+    "quarter_high": 267.1000061035156,
     "quarter_key": "2026-Q4",
     "quarter_low": 264.1499938964844
   },
@@ -9007,7 +9007,7 @@
     "levels_quarter_key": "2026-Q4",
     "quarter_high": 417.1000061035156,
     "quarter_key": "2026-Q4",
-    "quarter_low": 410.45001220703125
+    "quarter_low": 409.6000061035156
   },
   "RECLTD": {
     "BC": {
@@ -9183,7 +9183,7 @@
     },
     "L3": {
       "last_alert_quarter": "2026-Q4",
-      "side": "below"
+      "side": "above"
     },
     "PrevHigh": {
       "last_alert_quarter": null,
@@ -9272,7 +9272,7 @@
     "levels_quarter_key": "2026-Q4",
     "quarter_high": 153.75999450683594,
     "quarter_key": "2026-Q4",
-    "quarter_low": 148.6699981689453
+    "quarter_low": 148.47999572753906
   },
   "SBICARD": {
     "BC": {
@@ -10014,7 +10014,7 @@
     "levels_quarter_key": "2026-Q4",
     "quarter_high": 1683.199951171875,
     "quarter_key": "2026-Q4",
-    "quarter_low": 1557.300048828125
+    "quarter_low": 1554.5999755859375
   },
   "TATACONSUM": {
     "BC": {
@@ -10067,7 +10067,7 @@
     "levels_quarter_key": "2026-Q4",
     "quarter_high": 1145.0,
     "quarter_key": "2026-Q4",
-    "quarter_low": 1123.5
+    "quarter_low": 1122.5999755859375
   },
   "TATAELXSI": {
     "BC": {
@@ -10913,7 +10913,7 @@
       "TC": 1177.2833251953125
     },
     "levels_quarter_key": "2026-Q4",
-    "quarter_high": 1371.4000244140625,
+    "quarter_high": 1373.4000244140625,
     "quarter_key": "2026-Q4",
     "quarter_low": 1333.4000244140625
   },
@@ -11072,7 +11072,7 @@
       "TC": 257.6568564048297
     },
     "levels_quarter_key": "2026-Q4",
-    "quarter_high": 222.39999389648438,
+    "quarter_high": 222.47999572753906,
     "quarter_key": "2026-Q4",
     "quarter_low": 218.86000061035156
   },
