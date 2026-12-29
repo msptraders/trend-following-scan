@@ -2806,7 +2806,7 @@
     "levels_quarter_key": "2026-Q4",
     "quarter_high": 2100.0,
     "quarter_key": "2026-Q4",
-    "quarter_low": 2054.699951171875
+    "quarter_low": 2050.0
   },
   "CROMPTON": {
     "BC": {
@@ -3972,7 +3972,7 @@
     "levels_quarter_key": "2026-Q4",
     "quarter_high": 1787.5999755859375,
     "quarter_key": "2026-Q4",
-    "quarter_low": 1734.9000244140625
+    "quarter_low": 1734.300048828125
   },
   "GRASIM": {
     "BC": {
@@ -4288,7 +4288,7 @@
       "TC": 2364.0832926432295
     },
     "levels_quarter_key": "2026-Q4",
-    "quarter_high": 2663.60009765625,
+    "quarter_high": 2668.0,
     "quarter_key": "2026-Q4",
     "quarter_low": 2605.800048828125
   },
@@ -5880,7 +5880,7 @@
     "levels_quarter_key": "2026-Q4",
     "quarter_high": 2729.0,
     "quarter_key": "2026-Q4",
-    "quarter_low": 2589.39990234375
+    "quarter_low": 2589.0
   },
   "KEI": {
     "BC": {
@@ -8634,7 +8634,7 @@
       "TC": 1198.6500244140625
     },
     "levels_quarter_key": "2026-Q4",
-    "quarter_high": 1255.199951171875,
+    "quarter_high": 1259.0,
     "quarter_key": "2026-Q4",
     "quarter_low": 1216.0
   },
