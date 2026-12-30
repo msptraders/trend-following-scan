@@ -62,24 +62,12 @@ WATCHLIST = [
 ]
 
 STATE_FILE = "alerted.json"
-CPR_GROUP = {"TC", "BC", "CP"}
-ALL_LEVELS = ["BC", "CP", "TC", "PrevHigh", "PrevLow", "R125", "S125", "H3", "L3"]
+ALL_LEVELS = ["PrevHigh", "PrevLow"]
 
 def calculate_levels(prev_high, prev_low, prev_close):
-    pivot = (prev_high + prev_low + prev_close) / 3
-    bc = (prev_high + prev_low) / 2
-    tc = (2 * pivot) - bc
-    price_range = prev_high - prev_low
     return {
-        "BC": bc,
-        "CP": pivot,
-        "TC": tc,
         "PrevHigh": prev_high,
         "PrevLow": prev_low,
-        "R125": prev_high + price_range * 0.25,
-        "S125": prev_low - price_range * 0.25,
-        "H3": prev_close + price_range * 1.1 / 4,
-        "L3": prev_close - price_range * 1.1 / 4,
     }
 
 def get_quarterly_levels(symbol):
@@ -177,7 +165,7 @@ def main():
         try:
             symbol_state = state.get(symbol, {})
             levels = symbol_state.get("levels")
-            if not levels or symbol_state.get("levels_quarter_key") != QUARTER_KEY:
+            if not levels or symbol_state.get("levels_quarter_key") != QUARTER_KEY or set(levels.keys()) != set(ALL_LEVELS):
                 levels = get_quarterly_levels(symbol)
                 time.sleep(0.3)
                 if not levels:
@@ -194,25 +182,6 @@ def main():
                 print(f"No live price for {symbol}")
                 continue
 
-            stored_quarter_key = symbol_state.get("quarter_key")
-            if (
-                stored_quarter_key != QUARTER_KEY
-                or symbol_state.get("quarter_high") is None
-                or symbol_state.get("quarter_low") is None
-            ):
-                quarter_high = live_price
-                quarter_low = live_price
-            else:
-                quarter_high = float(symbol_state["quarter_high"])
-                quarter_low = float(symbol_state["quarter_low"])
-
-            cpr_hit = next(
-                (
-                    level for level in CPR_GROUP
-                    if symbol_state.get(level, {}).get("last_alert_quarter") == QUARTER_KEY
-                ),
-                None,
-            )
             for level in ALL_LEVELS:
                 level_price = levels[level]
                 level_state = symbol_state.get(level, {})
@@ -226,39 +195,23 @@ def main():
                     }
                     continue
                 if current_side != previous_side:
-                    if level == "PrevLow" and quarter_high >= min(
-                        levels["TC"], levels["BC"], levels["CP"]
-                    ):
-                        print(f"{symbol} PrevLow: muted; quarter high already touched CPR in {QUARTER_KEY}")
-                    elif level == "PrevHigh" and quarter_low <= max(
-                        levels["TC"], levels["BC"], levels["CP"]
-                    ):
-                        print(f"{symbol} PrevHigh: muted; quarter low already touched CPR in {QUARTER_KEY}")
-                    elif last_alert_quarter == QUARTER_KEY:
+                    if last_alert_quarter == QUARTER_KEY:
                         print(f"{symbol} {level}: already alerted in {QUARTER_KEY}")
-                    elif level in CPR_GROUP and cpr_hit is not None:
-                        print(f"{symbol} {level}: muted; CPR {cpr_hit} already alerted in {QUARTER_KEY}")
                     else:
                         direction = "UP" if current_side == "above" else "DOWN"
                         send_alert(symbol, level, direction)
                         last_alert_quarter = QUARTER_KEY
-                        if level in CPR_GROUP:
-                            cpr_hit = level
                 symbol_state[level] = {
                     "side": current_side,
                     "last_alert_quarter": last_alert_quarter,
                 }
 
-            quarter_high = max(quarter_high, live_price)
-            quarter_low = min(quarter_low, live_price)
             new_symbol_state = {
                 level: symbol_state[level]
                 for level in ALL_LEVELS if level in symbol_state
             }
             new_symbol_state["levels"] = levels
             new_symbol_state["levels_quarter_key"] = QUARTER_KEY
-            new_symbol_state["quarter_high"] = quarter_high
-            new_symbol_state["quarter_low"] = quarter_low
             new_symbol_state["quarter_key"] = QUARTER_KEY
             state[symbol] = new_symbol_state
         except Exception as error:
