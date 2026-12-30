@@ -1574,7 +1574,7 @@
     },
     "PrevLow": {
       "last_alert_quarter": "2026-Q4",
-      "side": "above"
+      "side": "below"
     },
     "levels": {
       "PrevHigh": 399.8518153056063,
