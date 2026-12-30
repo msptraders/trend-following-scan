@@ -902,7 +902,7 @@
     },
     "PrevLow": {
       "last_alert_quarter": "2026-Q4",
-      "side": "below"
+      "side": "above"
     },
     "levels": {
       "PrevHigh": 451.8038649177405,
@@ -1254,7 +1254,7 @@
     },
     "PrevLow": {
       "last_alert_quarter": "2026-Q4",
-      "side": "below"
+      "side": "above"
     },
     "levels": {
       "PrevHigh": 1315.0,
@@ -1794,7 +1794,7 @@
   "KFINTECH": {
     "PrevHigh": {
       "last_alert_quarter": "2026-Q4",
-      "side": "below"
+      "side": "above"
     },
     "PrevLow": {
       "last_alert_quarter": null,
