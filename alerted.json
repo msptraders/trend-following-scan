@@ -901,8 +901,8 @@
       "side": "below"
     },
     "PrevLow": {
-      "last_alert_quarter": null,
-      "side": "above"
+      "last_alert_quarter": "2026-Q4",
+      "side": "below"
     },
     "levels": {
       "PrevHigh": 451.8038649177405,
@@ -1254,7 +1254,7 @@
     },
     "PrevLow": {
       "last_alert_quarter": "2026-Q4",
-      "side": "above"
+      "side": "below"
     },
     "levels": {
       "PrevHigh": 1315.0,
@@ -1314,7 +1314,7 @@
   "HDFCLIFE": {
     "PrevHigh": {
       "last_alert_quarter": "2026-Q4",
-      "side": "above"
+      "side": "below"
     },
     "PrevLow": {
       "last_alert_quarter": null,
@@ -1397,8 +1397,8 @@
       "side": "below"
     },
     "PrevLow": {
-      "last_alert_quarter": null,
-      "side": "above"
+      "last_alert_quarter": "2026-Q4",
+      "side": "below"
     },
     "levels": {
       "PrevHigh": 632.0,
