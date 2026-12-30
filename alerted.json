@@ -758,7 +758,7 @@
     },
     "PrevLow": {
       "last_alert_quarter": "2026-Q4",
-      "side": "above"
+      "side": "below"
     },
     "levels": {
       "PrevHigh": 428.8316196032077,
@@ -1931,6 +1931,22 @@
     "levels": {
       "PrevHigh": 338.6000061035156,
       "PrevLow": 264.8999938964844
+    },
+    "levels_quarter_key": "2026-Q4",
+    "quarter_key": "2026-Q4"
+  },
+  "LTM": {
+    "PrevHigh": {
+      "last_alert_quarter": null,
+      "side": "below"
+    },
+    "PrevLow": {
+      "last_alert_quarter": null,
+      "side": "above"
+    },
+    "levels": {
+      "PrevHigh": 4821.631063721778,
+      "PrevLow": 3514.5215833988077
     },
     "levels_quarter_key": "2026-Q4",
     "quarter_key": "2026-Q4"
