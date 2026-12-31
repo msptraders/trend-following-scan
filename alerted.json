@@ -1,1 +1,1298 @@
-{}
+{
+  "360ONE": {
+    "ema21": 1249.0703853312634,
+    "ema8": 1268.4107950931516,
+    "last_alert_date": null,
+    "side": "above"
+  },
+  "ABB": {
+    "ema21": 7431.228780997112,
+    "ema8": 7522.695272025362,
+    "last_alert_date": null,
+    "side": "above"
+  },
+  "ABCAPITAL": {
+    "ema21": 406.19279771082034,
+    "ema8": 403.56535080463067,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "ACUTAAS": {
+    "ema21": 4273.896277360809,
+    "ema8": 4370.448992480156,
+    "last_alert_date": null,
+    "side": "above"
+  },
+  "ADANIENSOL": {
+    "ema21": 1301.3411282841364,
+    "ema8": 1259.7654281661405,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "ADANIENT": {
+    "ema21": 2391.2916116455294,
+    "ema8": 2280.4669405574396,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "ADANIGREEN": {
+    "ema21": 1135.2805484060018,
+    "ema8": 1071.4843350882495,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "ADANIPORTS": {
+    "ema21": 1848.3776198365024,
+    "ema8": 1827.924085541099,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "ADANIPOWER": {
+    "ema21": 191.55338235951155,
+    "ema8": 188.1460189197381,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "ALKEM": {
+    "ema21": 5235.07911368673,
+    "ema8": 5271.776193856789,
+    "last_alert_date": null,
+    "side": "above"
+  },
+  "AMBER": {
+    "ema21": 6477.88918374087,
+    "ema8": 6290.579404760549,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "AMBUJACEM": {
+    "ema21": 345.26483626161655,
+    "ema8": 329.4774146897448,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "ANANDRATHI": {
+    "ema21": 2453.45580810751,
+    "ema8": 2478.027806939814,
+    "last_alert_date": null,
+    "side": "above"
+  },
+  "ANGELONE": {
+    "ema21": 380.76750889598566,
+    "ema8": 382.7481772945264,
+    "last_alert_date": null,
+    "side": "above"
+  },
+  "APARINDS": {
+    "ema21": 14951.082511184397,
+    "ema8": 14733.589767365567,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "APLAPOLLO": {
+    "ema21": 1641.9506460998884,
+    "ema8": 1591.8104393038052,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "APOLLOHOSP": {
+    "ema21": 9386.458061211411,
+    "ema8": 9507.967920455612,
+    "last_alert_date": null,
+    "side": "above"
+  },
+  "ASHOKLEY": {
+    "ema21": 144.54546901261716,
+    "ema8": 138.07761251044386,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "ASIANPAINT": {
+    "ema21": 2514.4510631085286,
+    "ema8": 2472.62224733962,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "ASTRAL": {
+    "ema21": 1198.5447979369267,
+    "ema8": 1154.0603698772218,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "ATHERENERG": {
+    "ema21": 2070.5107783560034,
+    "ema8": 2121.7490317121355,
+    "last_alert_date": null,
+    "side": "above"
+  },
+  "AUBANK": {
+    "ema21": 958.6868028768271,
+    "ema8": 956.3311245369421,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "AUROPHARMA": {
+    "ema21": 1900.9375400118233,
+    "ema8": 1930.7346868768907,
+    "last_alert_date": null,
+    "side": "above"
+  },
+  "AXISBANK": {
+    "ema21": 1403.1214318973514,
+    "ema8": 1400.597828581358,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "BAJAJ-AUTO": {
+    "ema21": 10419.09073473027,
+    "ema8": 10407.61641113929,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "BAJAJFINSV": {
+    "ema21": 1832.104936127401,
+    "ema8": 1822.0030725975103,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "BAJFINANCE": {
+    "ema21": 1082.4926102842585,
+    "ema8": 1086.274387923715,
+    "last_alert_date": null,
+    "side": "above"
+  },
+  "BANDHANBNK": {
+    "ema21": 154.3480797531843,
+    "ema8": 149.59947203049063,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "BANKBARODA": {
+    "ema21": 288.35022052761354,
+    "ema8": 291.1490111495482,
+    "last_alert_date": null,
+    "side": "above"
+  },
+  "BANKINDIA": {
+    "ema21": 163.37119403157237,
+    "ema8": 161.25126689106133,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "BDL": {
+    "ema21": 1104.3099923952211,
+    "ema8": 1092.6108812689645,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "BEL": {
+    "ema21": 412.40984880478624,
+    "ema8": 409.10811403131515,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "BHARATFORG": {
+    "ema21": 1852.533623054454,
+    "ema8": 1841.1696717781363,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "BHARTIARTL": {
+    "ema21": 1998.7255741820688,
+    "ema8": 1965.8709506464786,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "BHEL": {
+    "ema21": 441.24269328658124,
+    "ema8": 444.0869083670187,
+    "last_alert_date": null,
+    "side": "above"
+  },
+  "BIOCON": {
+    "ema21": 414.1193935121499,
+    "ema8": 430.48374432341694,
+    "last_alert_date": null,
+    "side": "above"
+  },
+  "BLUESTARCO": {
+    "ema21": 1685.4000936146017,
+    "ema8": 1644.026826003395,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "BOSCHLTD": {
+    "ema21": 2801.220056863235,
+    "ema8": 2840.8483053293935,
+    "last_alert_date": null,
+    "side": "above"
+  },
+  "BPCL": {
+    "ema21": 296.3662837467162,
+    "ema8": 294.25815643417354,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "BRITANNIA": {
+    "ema21": 4802.2284409936365,
+    "ema8": 4719.093587671051,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "BSE": {
+    "ema21": 4101.114312807461,
+    "ema8": 4147.082267632839,
+    "last_alert_date": null,
+    "side": "above"
+  },
+  "CAMS": {
+    "ema21": 722.2066920795886,
+    "ema8": 711.5568676866042,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "CANBK": {
+    "ema21": 126.31096427767402,
+    "ema8": 123.15964288554451,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "CDSL": {
+    "ema21": 1379.9951697901595,
+    "ema8": 1351.2065493080927,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "CGPOWER": {
+    "ema21": 792.8455685979185,
+    "ema8": 779.5595373002436,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "CHOLAFIN": {
+    "ema21": 1749.1159632174968,
+    "ema8": 1734.1009413460563,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "CIPLA": {
+    "ema21": 1503.7098258276296,
+    "ema8": 1519.7885083221122,
+    "last_alert_date": null,
+    "side": "above"
+  },
+  "COALINDIA": {
+    "ema21": 386.49303803716566,
+    "ema8": 383.5542484161543,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "COCHINSHIP": {
+    "ema21": 1094.3792859343241,
+    "ema8": 1064.4984038040932,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "COFORGE": {
+    "ema21": 2222.515836803488,
+    "ema8": 2254.428466940659,
+    "last_alert_date": null,
+    "side": "above"
+  },
+  "COLPAL": {
+    "ema21": 1672.4056076492618,
+    "ema8": 1625.051306665786,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "CONCOR": {
+    "ema21": 404.4276726387202,
+    "ema8": 395.71001203673137,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "COROMANDEL": {
+    "ema21": 2021.576539827467,
+    "ema8": 2037.3072493246812,
+    "last_alert_date": null,
+    "side": "above"
+  },
+  "CROMPTON": {
+    "ema21": 211.74598601692642,
+    "ema8": 214.04996433285496,
+    "last_alert_date": null,
+    "side": "above"
+  },
+  "CUB": {
+    "ema21": 204.3186581560988,
+    "ema8": 195.383138915894,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "CUMMINSIND": {
+    "ema21": 4269.741490340777,
+    "ema8": 4258.753832047727,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "DABUR": {
+    "ema21": 387.11711450773925,
+    "ema8": 377.8028780584546,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "DATAPATTNS": {
+    "ema21": 4874.756163755047,
+    "ema8": 5058.137677361361,
+    "last_alert_date": null,
+    "side": "above"
+  },
+  "DELHIVERY": {
+    "ema21": 460.5368169135444,
+    "ema8": 461.09951595640575,
+    "last_alert_date": null,
+    "side": "above"
+  },
+  "DIVISLAB": {
+    "ema21": 12634.873089106262,
+    "ema8": 12985.274688280651,
+    "last_alert_date": null,
+    "side": "above"
+  },
+  "DIXON": {
+    "ema21": 12411.154277691228,
+    "ema8": 12006.92662661031,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "DLF": {
+    "ema21": 783.7023700879213,
+    "ema8": 781.8509836107537,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "DMART": {
+    "ema21": 3489.4569312037393,
+    "ema8": 3470.8966384298938,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "DRREDDY": {
+    "ema21": 1361.8538654480387,
+    "ema8": 1346.2508236665626,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "EICHERMOT": {
+    "ema21": 8266.912616558731,
+    "ema8": 8374.828198602454,
+    "last_alert_date": null,
+    "side": "above"
+  },
+  "ENRIN": {
+    "ema21": 3319.1822992354078,
+    "ema8": 3338.4613297817186,
+    "last_alert_date": null,
+    "side": "above"
+  },
+  "ETERNAL": {
+    "ema21": 398.7298609100225,
+    "ema8": 408.40699076817185,
+    "last_alert_date": null,
+    "side": "above"
+  },
+  "FEDERALBNK": {
+    "ema21": 345.2243180299008,
+    "ema8": 341.0883115973516,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "FORCEMOT": {
+    "ema21": 24951.98506486295,
+    "ema8": 26337.570430338284,
+    "last_alert_date": null,
+    "side": "above"
+  },
+  "FORTIS": {
+    "ema21": 880.8253191793763,
+    "ema8": 902.7524605292492,
+    "last_alert_date": null,
+    "side": "above"
+  },
+  "GAIL": {
+    "ema21": 185.57212064845996,
+    "ema8": 182.04002163127552,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "GLENMARK": {
+    "ema21": 3141.646179892233,
+    "ema8": 3293.6787253101215,
+    "last_alert_date": null,
+    "side": "above"
+  },
+  "GMRAIRPORT": {
+    "ema21": 94.2067980008381,
+    "ema8": 92.2647501362123,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "GODREJCP": {
+    "ema21": 874.3147138336559,
+    "ema8": 853.8038383474003,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "GODREJPROP": {
+    "ema21": 1815.9911597613027,
+    "ema8": 1782.9385911921167,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "GRASIM": {
+    "ema21": 3115.1851075497157,
+    "ema8": 3118.244053114886,
+    "last_alert_date": null,
+    "side": "above"
+  },
+  "GVT&D": {
+    "ema21": 4145.1763633314395,
+    "ema8": 4064.858433022903,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "HAL": {
+    "ema21": 5460.923291650785,
+    "ema8": 5543.784101685049,
+    "last_alert_date": null,
+    "side": "above"
+  },
+  "HAVELLS": {
+    "ema21": 1069.0662900402126,
+    "ema8": 1040.4500434003048,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "HCLTECH": {
+    "ema21": 1437.0274821204616,
+    "ema8": 1420.2373410925761,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "HDFCAMC": {
+    "ema21": 2656.66978991882,
+    "ema8": 2656.9621321100476,
+    "last_alert_date": null,
+    "side": "above"
+  },
+  "HDFCBANK": {
+    "ema21": 852.7687492455698,
+    "ema8": 852.5093593485915,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "HDFCLIFE": {
+    "ema21": 586.9381861727048,
+    "ema8": 585.7430761545779,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "HEROMOTOCO": {
+    "ema21": 5315.799753290732,
+    "ema8": 5257.270383025518,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "HINDALCO": {
+    "ema21": 914.4524674401647,
+    "ema8": 908.9174680530972,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "HINDPETRO": {
+    "ema21": 389.6050362450781,
+    "ema8": 393.1798575141342,
+    "last_alert_date": null,
+    "side": "above"
+  },
+  "HINDUNILVR": {
+    "ema21": 2144.9707941753186,
+    "ema8": 2146.7860623309252,
+    "last_alert_date": null,
+    "side": "above"
+  },
+  "HINDZINC": {
+    "ema21": 535.4855191205809,
+    "ema8": 531.4809613366954,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "HYUNDAI": {
+    "ema21": 1895.466852722536,
+    "ema8": 1833.400750533887,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "ICICIBANK": {
+    "ema21": 1631.8139148541673,
+    "ema8": 1636.0061788588248,
+    "last_alert_date": null,
+    "side": "above"
+  },
+  "ICICIGI": {
+    "ema21": 1672.9513912662178,
+    "ema8": 1671.6285619675964,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "ICICILIFE": {
+    "ema21": 453.028195175169,
+    "ema8": 445.6169944921869,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "IDEA": {
+    "ema21": 11.09528520680619,
+    "ema8": 10.55348761028223,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "IDFCFIRSTB": {
+    "ema21": 81.69584806056857,
+    "ema8": 80.68451358516994,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "INDHOTEL": {
+    "ema21": 896.8797220278212,
+    "ema8": 901.2549663820861,
+    "last_alert_date": null,
+    "side": "above"
+  },
+  "INDIANB": {
+    "ema21": 887.1241756715386,
+    "ema8": 863.2393043994745,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "INDIGO": {
+    "ema21": 5491.176265601333,
+    "ema8": 5414.271509736394,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "INDUSINDBK": {
+    "ema21": 979.9315692419367,
+    "ema8": 997.7390859854271,
+    "last_alert_date": null,
+    "side": "above"
+  },
+  "INDUSTOWER": {
+    "ema21": 371.35471427000704,
+    "ema8": 364.43671460123215,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "INFY": {
+    "ema21": 1126.4580565639164,
+    "ema8": 1101.8261312886696,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "IOC": {
+    "ema21": 145.17785438270118,
+    "ema8": 145.81333635257576,
+    "last_alert_date": null,
+    "side": "above"
+  },
+  "IRFC": {
+    "ema21": 77.66528719249364,
+    "ema8": 76.10921229000505,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "ITC": {
+    "ema21": 298.54227858524126,
+    "ema8": 297.91991208914664,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "JINDALSTEL": {
+    "ema21": 1101.1528736809041,
+    "ema8": 1091.1837418946072,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "JIOFIN": {
+    "ema21": 208.4381839406405,
+    "ema8": 202.22220167947484,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "JSWENERGY": {
+    "ema21": 487.91034103583297,
+    "ema8": 482.53023123493614,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "JSWSTEEL": {
+    "ema21": 1311.4065846383817,
+    "ema8": 1307.4412680830715,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "JUBLFOOD": {
+    "ema21": 417.5890899753515,
+    "ema8": 412.71992973867975,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "KALYANKJIL": {
+    "ema21": 697.4888603898288,
+    "ema8": 710.4243458391646,
+    "last_alert_date": null,
+    "side": "above"
+  },
+  "KARURVYSYA": {
+    "ema21": 323.3775946394843,
+    "ema8": 308.9424541032388,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "KAYNES": {
+    "ema21": 2661.2695179689827,
+    "ema8": 2545.77872992019,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "KEI": {
+    "ema21": 3676.0004462836537,
+    "ema8": 3592.701815612594,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "KFINTECH": {
+    "ema21": 979.2967394590185,
+    "ema8": 986.7912634706064,
+    "last_alert_date": null,
+    "side": "above"
+  },
+  "KOTAKBANK": {
+    "ema21": 512.5310892707944,
+    "ema8": 514.3883394610343,
+    "last_alert_date": null,
+    "side": "above"
+  },
+  "KPITTECH": {
+    "ema21": 544.5463711073729,
+    "ema8": 543.2501083510602,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "LAURUSLABS": {
+    "ema21": 2702.9797020360143,
+    "ema8": 2757.708484290712,
+    "last_alert_date": null,
+    "side": "above"
+  },
+  "LICHSGFIN": {
+    "ema21": 565.4140537986478,
+    "ema8": 556.1235830006722,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "LICI": {
+    "ema21": 404.08380895881294,
+    "ema8": 399.8484506572248,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "LODHA": {
+    "ema21": 1219.3359063114597,
+    "ema8": 1218.296865365762,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "LT": {
+    "ema21": 4200.077446550251,
+    "ema8": 4217.467059742662,
+    "last_alert_date": null,
+    "side": "above"
+  },
+  "LTF": {
+    "ema21": 264.77115808920496,
+    "ema8": 261.8477850970209,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "LTM": {
+    "ema21": 4221.671931146585,
+    "ema8": 4142.766042629589,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "LUPIN": {
+    "ema21": 2117.4143071399385,
+    "ema8": 2130.302483303599,
+    "last_alert_date": null,
+    "side": "above"
+  },
+  "M&M": {
+    "ema21": 3429.96564222522,
+    "ema8": 3444.1760440947373,
+    "last_alert_date": null,
+    "side": "above"
+  },
+  "MAHABANK": {
+    "ema21": 92.10793439075479,
+    "ema8": 88.53387593724199,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "MANAPPURAM": {
+    "ema21": 257.90979316854737,
+    "ema8": 248.30408442798586,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "MANKIND": {
+    "ema21": 2772.4012167420783,
+    "ema8": 2808.4796818951677,
+    "last_alert_date": null,
+    "side": "above"
+  },
+  "MARICO": {
+    "ema21": 938.5887756952353,
+    "ema8": 943.2362214378786,
+    "last_alert_date": null,
+    "side": "above"
+  },
+  "MARUTI": {
+    "ema21": 13309.856329883607,
+    "ema8": 13155.510050988172,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "MAXHEALTH": {
+    "ema21": 1091.5856739765345,
+    "ema8": 1108.6402562884023,
+    "last_alert_date": null,
+    "side": "above"
+  },
+  "MAZDOCK": {
+    "ema21": 1883.8174827503403,
+    "ema8": 1866.8406629160995,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "MCX": {
+    "ema21": 3933.7455552080105,
+    "ema8": 3935.029665713625,
+    "last_alert_date": null,
+    "side": "above"
+  },
+  "MFSL": {
+    "ema21": 1406.1919065788602,
+    "ema8": 1411.48950327568,
+    "last_alert_date": null,
+    "side": "above"
+  },
+  "MOTHERSON": {
+    "ema21": 165.7910022140236,
+    "ema8": 165.35015071937457,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "MOTILALOFS": {
+    "ema21": 1278.2354300015966,
+    "ema8": 1307.7822856832895,
+    "last_alert_date": null,
+    "side": "above"
+  },
+  "MPHASIS": {
+    "ema21": 2379.580154069033,
+    "ema8": 2318.1345634377813,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "MUTHOOTFIN": {
+    "ema21": 2495.5594256229274,
+    "ema8": 2455.2891258872305,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "NAM-INDIA": {
+    "ema21": 995.3025097118511,
+    "ema8": 979.9771511602586,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "NATIONALUM": {
+    "ema21": 296.04978788432453,
+    "ema8": 289.09209337477637,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "NAUKRI": {
+    "ema21": 1201.8135542108002,
+    "ema8": 1171.45387763274,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "NAVINFLUOR": {
+    "ema21": 11379.175267421491,
+    "ema8": 11665.38302045592,
+    "last_alert_date": null,
+    "side": "above"
+  },
+  "NBCC": {
+    "ema21": 72.53305315854011,
+    "ema8": 70.63693772333045,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "NESTLEIND": {
+    "ema21": 1294.5549328519162,
+    "ema8": 1291.4010542010005,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "NHPC": {
+    "ema21": 76.90800276967717,
+    "ema8": 76.7153022557574,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "NMDC": {
+    "ema21": 65.86311335475524,
+    "ema8": 64.51747138376675,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "NTPC": {
+    "ema21": 318.23913823198035,
+    "ema8": 316.2815922729763,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "NYKAA": {
+    "ema21": 373.28900725243034,
+    "ema8": 377.8426025250324,
+    "last_alert_date": null,
+    "side": "above"
+  },
+  "OBEROIRLTY": {
+    "ema21": 1801.26669324952,
+    "ema8": 1751.8669729728467,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "OFSS": {
+    "ema21": 9421.095537135794,
+    "ema8": 9232.191204356488,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "OIL": {
+    "ema21": 425.30718837965986,
+    "ema8": 421.59151186301267,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "ONGC": {
+    "ema21": 218.6387804730913,
+    "ema8": 216.573723360489,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "PAGEIND": {
+    "ema21": 30550.834043401526,
+    "ema8": 29647.296043796825,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "PATANJALI": {
+    "ema21": 321.205369958397,
+    "ema8": 280.8479911570324,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "PAYTM": {
+    "ema21": 1678.25985335607,
+    "ema8": 1655.5492627558522,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "PERSISTENT": {
+    "ema21": 6206.416173038537,
+    "ema8": 6173.627354192792,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "PETRONET": {
+    "ema21": 335.6060792729788,
+    "ema8": 337.877934014522,
+    "last_alert_date": null,
+    "side": "above"
+  },
+  "PFC": {
+    "ema21": 313.1113248951014,
+    "ema8": 307.059148724484,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "PGEL": {
+    "ema21": 549.9364547611384,
+    "ema8": 539.4902754039433,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "PHOENIXLTD": {
+    "ema21": 2294.5387001978,
+    "ema8": 2346.3243594261317,
+    "last_alert_date": null,
+    "side": "above"
+  },
+  "PIDILITIND": {
+    "ema21": 1590.330962343203,
+    "ema8": 1590.3772433612714,
+    "last_alert_date": null,
+    "side": "above"
+  },
+  "PIIND": {
+    "ema21": 1400.1994793072804,
+    "ema8": 1288.5041361848553,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "PNB": {
+    "ema21": 144.0826420219466,
+    "ema8": 143.1871359120049,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "PNBHOUSING": {
+    "ema21": 1113.8006011526136,
+    "ema8": 1097.7839081585105,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "POLICYBZR": {
+    "ema21": 1212.6694445629876,
+    "ema8": 1242.3215228370825,
+    "last_alert_date": null,
+    "side": "above"
+  },
+  "POLYCAB": {
+    "ema21": 7319.322550718916,
+    "ema8": 7178.280712231392,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "POWERGRID": {
+    "ema21": 266.8351946968583,
+    "ema8": 268.26310946698976,
+    "last_alert_date": null,
+    "side": "above"
+  },
+  "POWERINDIA": {
+    "ema21": 30932.112606818366,
+    "ema8": 30700.364053894045,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "PREMIERENE": {
+    "ema21": 753.5395104376303,
+    "ema8": 711.1164811565233,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "PRESTIGE": {
+    "ema21": 1687.4641807981125,
+    "ema8": 1664.1388263609806,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "RADICO": {
+    "ema21": 4392.339198135463,
+    "ema8": 4297.649394719485,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "RBLBANK": {
+    "ema21": 406.8233291390127,
+    "ema8": 410.0576488563094,
+    "last_alert_date": null,
+    "side": "above"
+  },
+  "RECLTD": {
+    "ema21": 284.57263622378787,
+    "ema8": 279.1168517204395,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "RELIANCE": {
+    "ema21": 1260.6715094160668,
+    "ema8": 1230.3901623167549,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "RVNL": {
+    "ema21": 183.47501775309337,
+    "ema8": 179.41975688928275,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "SAGILITY": {
+    "ema21": 42.688899629744,
+    "ema8": 41.04461834950331,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "SAIL": {
+    "ema21": 154.37936815585343,
+    "ema8": 149.35335151205228,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "SBICARD": {
+    "ema21": 547.5398823474872,
+    "ema8": 534.1700187350132,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "SBILIFE": {
+    "ema21": 1774.6501626424254,
+    "ema8": 1748.611998304818,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "SBIN": {
+    "ema21": 1095.9179455297344,
+    "ema8": 1087.4319272506125,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "SHREECEM": {
+    "ema21": 23163.549444544446,
+    "ema8": 22420.05640390631,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "SHRIRAMFIN": {
+    "ema21": 882.5307386050814,
+    "ema8": 855.5917180436392,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "SIEMENS": {
+    "ema21": 3719.94201449084,
+    "ema8": 3748.6192367545927,
+    "last_alert_date": null,
+    "side": "above"
+  },
+  "SOLARINDS": {
+    "ema21": 19764.329954344958,
+    "ema8": 19788.768145622565,
+    "last_alert_date": null,
+    "side": "above"
+  },
+  "SONACOMS": {
+    "ema21": 977.0257105056827,
+    "ema8": 999.4413796472834,
+    "last_alert_date": null,
+    "side": "above"
+  },
+  "SRF": {
+    "ema21": 2543.666427984323,
+    "ema8": 2496.86230769041,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "SUNPHARMA": {
+    "ema21": 2064.844487213812,
+    "ema8": 2141.613929734989,
+    "last_alert_date": null,
+    "side": "above"
+  },
+  "SUPREMEIND": {
+    "ema21": 3010.840992370971,
+    "ema8": 2923.7902135183062,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "SUZLON": {
+    "ema21": 33.10089857126311,
+    "ema8": 31.56643199823659,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "SWIGGY": {
+    "ema21": 202.24439388263235,
+    "ema8": 205.6857479634014,
+    "last_alert_date": null,
+    "side": "above"
+  },
+  "SYRMA": {
+    "ema21": 1635.858911925834,
+    "ema8": 1652.4236588177696,
+    "last_alert_date": null,
+    "side": "above"
+  },
+  "TATACONSUM": {
+    "ema21": 1121.1634170963507,
+    "ema8": 1107.478345895413,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "TATAELXSI": {
+    "ema21": 3781.675570789936,
+    "ema8": 3733.275368498516,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "TATAPOWER": {
+    "ema21": 324.32684884876096,
+    "ema8": 320.2981001521335,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "TATASTEEL": {
+    "ema21": 161.39893721548566,
+    "ema8": 158.14737395940466,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "TCS": {
+    "ema21": 2521.2960732725996,
+    "ema8": 2493.900515050063,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "TECHM": {
+    "ema21": 921.6803516242945,
+    "ema8": 915.2898878372497,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "TIINDIA": {
+    "ema21": 2092.1016804073065,
+    "ema8": 2016.0396324133335,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "TITAN": {
+    "ema21": 4743.147352554001,
+    "ema8": 4757.8101518119,
+    "last_alert_date": null,
+    "side": "above"
+  },
+  "TMPV": {
+    "ema21": 255.09969335055186,
+    "ema8": 249.06365453868713,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "TORNTPHARM": {
+    "ema21": 5073.558772383751,
+    "ema8": 5131.4646464039215,
+    "last_alert_date": null,
+    "side": "above"
+  },
+  "TRENT": {
+    "ema21": 3236.745223398234,
+    "ema8": 3253.8471416908756,
+    "last_alert_date": null,
+    "side": "above"
+  },
+  "TVSMOTOR": {
+    "ema21": 4331.263454011649,
+    "ema8": 4287.124292622538,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "UJJIVANSFB": {
+    "ema21": 53.20416277260539,
+    "ema8": 52.120961448131105,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "ULTRACEMCO": {
+    "ema21": 11976.792447189207,
+    "ema8": 11810.715735527894,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "UNIONBANK": {
+    "ema21": 200.58034805895468,
+    "ema8": 197.52913743715703,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "UNITDSPR": {
+    "ema21": 1394.122779931955,
+    "ema8": 1356.1886213537134,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "UNOMINDA": {
+    "ema21": 1379.1242342215628,
+    "ema8": 1380.5329658506796,
+    "last_alert_date": null,
+    "side": "above"
+  },
+  "UPL": {
+    "ema21": 508.5249884488292,
+    "ema8": 484.4743754729734,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "VBL": {
+    "ema21": 422.80596916869945,
+    "ema8": 418.4832668743072,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "VEDL": {
+    "ema21": 230.01491234827182,
+    "ema8": 224.39763961681763,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "VMM": {
+    "ema21": 85.80115162273093,
+    "ema8": 84.13132958726564,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "VOLTAS": {
+    "ema21": 1166.644531974598,
+    "ema8": 1138.4184850600413,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "WAAREEENER": {
+    "ema21": 2127.9646529549486,
+    "ema8": 1963.433533635222,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "WIPRO": {
+    "ema21": 189.00635029499716,
+    "ema8": 185.88391787083043,
+    "last_alert_date": null,
+    "side": "below"
+  },
+  "YESBANK": {
+    "ema21": 19.051691387276673,
+    "ema8": 20.1428909323853,
+    "last_alert_date": null,
+    "side": "above"
+  },
+  "ZYDUSLIFE": {
+    "ema21": 1277.2706783187261,
+    "ema8": 1303.7176054228669,
+    "last_alert_date": null,
+    "side": "above"
+  }
+}
