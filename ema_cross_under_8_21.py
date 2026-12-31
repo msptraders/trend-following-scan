@@ -160,7 +160,7 @@ def send_alert(symbol, price, ema8, ema21, now):
     if not DISCORD_WEBHOOK:
         print("DISCORD_WEBHOOK is not configured; alert was not delivered")
         return False
-    response = requests.post(DISCORD_WEBHOOK, json={"content": message}, timeout=15)
+    response = requests.post(DISCORD_WEBHOOK, json={"username": SCANNER_NAME, "content": message}, timeout=15)
     response.raise_for_status()
     return True
 
