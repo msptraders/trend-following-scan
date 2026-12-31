@@ -81,6 +81,32 @@ def get_live_price(symbol):
     return float(close.iloc[-1]) if not close.empty else None
 
 
+def get_batch_live_prices():
+    """Fetch latest one-minute closes for the watchlist in one Yahoo request."""
+    tickers = [f"{symbol}.NS" for symbol in WATCHLIST]
+    try:
+        data = yf.download(
+            tickers=tickers, period="1d", interval="1m",
+            group_by="ticker", threads=True, progress=False,
+        )
+    except Exception as error:
+        print(f"Batch live-price download failed: {error}")
+        return {}
+    prices = {}
+    if data is None or data.empty or not isinstance(data.columns, pd.MultiIndex):
+        return prices
+    for symbol, ticker in zip(WATCHLIST, tickers):
+        try:
+            if ticker not in data.columns.get_level_values(0):
+                continue
+            close = pd.to_numeric(data[ticker]["Close"], errors="coerce").dropna()
+            if not close.empty:
+                prices[symbol] = float(close.iloc[-1])
+        except (KeyError, TypeError, ValueError, IndexError):
+            continue
+    return prices
+
+
 def get_daily_ema_values(symbol, live_price):
     """Return developing-day price and EMA values calculated from hlc3."""
     history = yf.Ticker(f"{symbol}.NS").history(period="1y", interval="1d", auto_adjust=False)
@@ -143,13 +169,16 @@ def main():
     now = datetime.now(IST)
     today = now.strftime("%Y-%m-%d")
     state = load_state()
+    batch_prices = get_batch_live_prices()
     state_changed = False
     alerts_sent = 0
     scanned = 0
 
     for symbol in WATCHLIST:
         try:
-            live_price = get_live_price(symbol)
+            live_price = batch_prices.get(symbol)
+            if live_price is None:
+                live_price = get_live_price(symbol)
             if live_price is None:
                 raise ValueError("no live LTP available")
             values = get_daily_ema_values(symbol, live_price)
