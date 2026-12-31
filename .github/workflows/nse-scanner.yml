@@ -24,7 +24,7 @@ jobs:
       - name: Run EMA Cross Under 8_21
         env:
           DISCORD_WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
-        run: python nse_pivot_scanner_v5.py
+        run: python ema_cross_under_8_21.py
       - name: Save state only when changed
         run: |
           git config user.name "scanner-bot"
