@@ -4,16 +4,15 @@ import time
 from datetime import datetime
 from zoneinfo import ZoneInfo
 
+import pandas as pd
 import requests
 import yfinance as yf
-import pandas as pd
 
+SCANNER_NAME = "EMA Cross Under 8_21"
 DISCORD_WEBHOOK = os.getenv("DISCORD_WEBHOOK", "")
 IST = ZoneInfo("Asia/Kolkata")
-now = datetime.now(IST)
-QUARTER_KEY = f"{now.year}-Q{(now.month - 1) // 3 + 1}"
+STATE_FILE = "alerted.json"
 
-# F&O stocks, sector-wise final list, December 2026. 216 stocks, no indices.
 WATCHLIST = [
     "HYUNDAI", "FORCEMOT", "ATHERENERG", "ASHOKLEY", "BAJAJ-AUTO",
     "BHARATFORG", "BOSCHLTD", "EICHERMOT", "HEROMOTOCO", "M&M",
@@ -61,165 +60,154 @@ WATCHLIST = [
     "ADANIENSOL",
 ]
 
-STATE_FILE = "alerted.json"
-ALL_LEVELS = ["PrevHigh", "PrevLow"]
-
-def calculate_levels(prev_high, prev_low, prev_close):
-    return {
-        "PrevHigh": prev_high,
-        "PrevLow": prev_low,
-    }
-
-def get_quarterly_levels(symbol):
-    # Fetch one-month bars and select the three completed bars in the
-    # previous calendar quarter using calendar dates.
-    history = yf.Ticker(f"{symbol}.NS").history(period="12mo", interval="1mo")
-    if history.empty:
-        return None
-    now = datetime.now(IST)
-    active_quarter = (now.month - 1) // 3 + 1
-    if active_quarter == 1:
-        previous_year, previous_quarter = now.year - 1, 4
-    else:
-        previous_year, previous_quarter = now.year, active_quarter - 1
-    selected_periods = {
-        (previous_quarter - 1) * 3 + 1,
-        (previous_quarter - 1) * 3 + 2,
-        (previous_quarter - 1) * 3 + 3,
-    }
-    selected = history[
-        (history.index.year == previous_year)
-        & (history.index.month.isin(selected_periods))
-    ].sort_index()
-    if len(selected) != 3:
-        print(
-            f"Quarterly history incomplete for {symbol}: "
-            f"expected {previous_year}-Q{previous_quarter}, got {len(selected)} rows"
-        )
-        return None
-    prev_quarter_high = float(selected["High"].max())
-    prev_quarter_low = float(selected["Low"].min())
-    prev_quarter_close = float(selected["Close"].iloc[-1])
-    return calculate_levels(prev_quarter_high, prev_quarter_low, prev_quarter_close)
-
-def get_live_price(symbol):
-    history = yf.Ticker(f"{symbol}.NS").history(period="1d", interval="1m")
-    if history.empty:
-        return None
-    return float(history["Close"].iloc[-1])
-
-def send_alert(symbol, level, direction):
-    title = f"{symbol} has tested quarterly {level}."
-    embed = {
-        "title": title,
-        "color": 0x2ECC71 if direction == "UP" else 0xE74C3C,
-    }
-    payload = {"username": "MSP Trend Following Scan", "embeds": [embed]}
-    print(title)
-
-    if DISCORD_WEBHOOK:
-        response = requests.post(DISCORD_WEBHOOK, json=payload, timeout=15)
-        response.raise_for_status()
-
 def load_state():
     if not os.path.exists(STATE_FILE):
         return {}
     try:
         with open(STATE_FILE, "r", encoding="utf-8") as state_file:
-            return json.load(state_file)
-    except (OSError, json.JSONDecodeError):
+            loaded = json.load(state_file)
+        return loaded if isinstance(loaded, dict) else {}
+    except (OSError, json.JSONDecodeError) as error:
+        print(f"State file could not be read; starting with empty state: {error}")
         return {}
 
-def get_batch_live_prices():
-    """Fetch one-minute live prices for the full watchlist in one request."""
-    tickers = [f"{symbol}.NS" for symbol in WATCHLIST]
-    try:
-        data = yf.download(
-            tickers=tickers, period="1d", interval="1m",
-            group_by="ticker", threads=True, progress=False,
-        )
-    except Exception as error:
-        print(f"Batch live-price download failed: {error}")
-        return {}
-    prices = {}
-    if data is None or data.empty:
-        return prices
-    for symbol, ticker in zip(WATCHLIST, tickers):
-        try:
-            if not isinstance(data.columns, pd.MultiIndex):
-                continue
-            if ticker not in data.columns.get_level_values(0):
-                continue
-            close = data[ticker]["Close"].dropna()
-            if not close.empty:
-                prices[symbol] = float(close.iloc[-1])
-        except (KeyError, TypeError, ValueError, IndexError):
-            continue
-    return prices
+
+def get_live_price(symbol):
+    """Use the latest one-minute Yahoo candle close as the current LTP."""
+    history = yf.Ticker(f"{symbol}.NS").history(period="1d", interval="1m")
+    if history.empty:
+        return None
+    close = pd.to_numeric(history["Close"], errors="coerce").dropna()
+    return float(close.iloc[-1]) if not close.empty else None
+
+
+def get_daily_ema_values(symbol, live_price):
+    """Return developing-day price and EMA values calculated from hlc3."""
+    history = yf.Ticker(f"{symbol}.NS").history(period="1y", interval="1d", auto_adjust=False)
+    if history is None or history.empty or len(history) < 100:
+        raise ValueError(f"insufficient daily history: {0 if history is None else len(history)} rows")
+
+    history = history.sort_index()
+    for column in ("High", "Low", "Close"):
+        if column not in history.columns:
+            raise ValueError(f"daily data missing {column}")
+
+    today = datetime.now(IST).date()
+    last_session_date = history.index[-1].date()
+    if last_session_date != today:
+        raise ValueError(f"no developing daily candle for IST date {today}; latest bar is {last_session_date}")
+
+    high = float(history["High"].iloc[-1])
+    low = float(history["Low"].iloc[-1])
+    if not all(pd.notna(value) for value in (high, low, live_price)):
+        raise ValueError("invalid developing daily OHLC/LTP")
+
+    # Keep all completed daily bars; replace today's Close with the latest LTP.
+    hlc3 = (pd.to_numeric(history["High"], errors="coerce")
+            + pd.to_numeric(history["Low"], errors="coerce")
+            + pd.to_numeric(history["Close"], errors="coerce")) / 3.0
+    hlc3.iloc[-1] = (high + low + float(live_price)) / 3.0
+
+    ema8 = hlc3.ewm(span=8, adjust=False).mean()
+    ema21 = hlc3.ewm(span=21, adjust=False).mean()
+
+    # The preceding row is the previous completed daily candle.
+    previous_side = "above" if float(ema8.iloc[-2]) >= float(ema21.iloc[-2]) else "below"
+    current_side = "above" if float(ema8.iloc[-1]) >= float(ema21.iloc[-1]) else "below"
+    return {
+        "price": float(live_price),
+        "previous_side": previous_side,
+        "side": current_side,
+        "ema8": float(ema8.iloc[-1]),
+        "ema21": float(ema21.iloc[-1]),
+    }
+
+
+def send_alert(symbol, price, ema8, ema21, now):
+    message = (
+        f"{SCANNER_NAME}\n"
+        f"{symbol} | 1D | EMA8 crossed below EMA21 (hlc3)\n"
+        f"Price: {price:.2f} | EMA8: {ema8:.2f} | EMA21: {ema21:.2f}\n"
+        f"Time: {now.strftime('%Y-%m-%d %H:%M')} IST"
+    )
+    print(f"ALERT: {symbol} EMA8 crossed below EMA21")
+    if not DISCORD_WEBHOOK:
+        print("DISCORD_WEBHOOK is not configured; alert was not delivered")
+        return False
+    response = requests.post(DISCORD_WEBHOOK, json={"content": message}, timeout=15)
+    response.raise_for_status()
+    return True
 
 
 def main():
+    now = datetime.now(IST)
+    today = now.strftime("%Y-%m-%d")
     state = load_state()
-    batch_prices = get_batch_live_prices()
+    state_changed = False
+    alerts_sent = 0
+    scanned = 0
+
     for symbol in WATCHLIST:
         try:
-            symbol_state = state.get(symbol, {})
-            levels = symbol_state.get("levels")
-            if not levels or symbol_state.get("levels_quarter_key") != QUARTER_KEY or set(levels.keys()) != set(ALL_LEVELS):
-                levels = get_quarterly_levels(symbol)
-                time.sleep(0.3)
-                if not levels:
-                    print(f"No quarterly data for {symbol}")
-                    continue
-                symbol_state["levels"] = levels
-                symbol_state["levels_quarter_key"] = QUARTER_KEY
+            live_price = get_live_price(symbol)
+            if live_price is None:
+                raise ValueError("no live LTP available")
+            values = get_daily_ema_values(symbol, live_price)
+            current = {
+                "side": values["side"],
+                "last_alert_date": None,
+                "ema8": values["ema8"],
+                "ema21": values["ema21"],
+            }
+            previous = state.get(symbol)
 
-            live_price = batch_prices.get(symbol)
-            if live_price is None:
-                live_price = get_live_price(symbol)
-                time.sleep(0.3)
-            if live_price is None:
-                print(f"No live price for {symbol}")
+            # New/missing symbols are seeded silently; legacy state is never reused.
+            if not isinstance(previous, dict) or not all(
+                key in previous for key in ("side", "last_alert_date", "ema8", "ema21")
+            ):
+                state[symbol] = current
+                state_changed = True
+                scanned += 1
+                print(f"{symbol}: seeded silently ({values['side']})")
                 continue
 
-            for level in ALL_LEVELS:
-                level_price = levels[level]
-                level_state = symbol_state.get(level, {})
-                previous_side = level_state.get("side")
-                last_alert_quarter = level_state.get("last_alert_quarter")
-                current_side = "above" if live_price >= level_price else "below"
-                if previous_side is None:
-                    symbol_state[level] = {
-                        "side": current_side,
-                        "last_alert_quarter": last_alert_quarter,
-                    }
-                    continue
-                if current_side != previous_side:
-                    if last_alert_quarter == QUARTER_KEY:
-                        print(f"{symbol} {level}: already alerted in {QUARTER_KEY}")
-                    else:
-                        direction = "UP" if current_side == "above" else "DOWN"
-                        send_alert(symbol, level, direction)
-                        last_alert_quarter = QUARTER_KEY
-                symbol_state[level] = {
-                    "side": current_side,
-                    "last_alert_quarter": last_alert_quarter,
-                }
+            last_alert_date = previous.get("last_alert_date")
+            should_alert = (
+                previous.get("side") == "above"
+                and values["side"] == "below"
+                and last_alert_date != today
+            )
 
-            new_symbol_state = {
-                level: symbol_state[level]
-                for level in ALL_LEVELS if level in symbol_state
-            }
-            new_symbol_state["levels"] = levels
-            new_symbol_state["levels_quarter_key"] = QUARTER_KEY
-            new_symbol_state["quarter_key"] = QUARTER_KEY
-            state[symbol] = new_symbol_state
+            if should_alert:
+                if send_alert(symbol, values["price"], values["ema8"], values["ema21"], now):
+                    current["last_alert_date"] = today
+                    alerts_sent += 1
+                else:
+                    # Do not consume the daily alert slot when delivery failed.
+                    current["last_alert_date"] = last_alert_date
+            else:
+                current["last_alert_date"] = last_alert_date
+
+            if any(previous.get(key) != current[key] for key in current):
+                state[symbol] = current
+                state_changed = True
+            scanned += 1
         except Exception as error:
             print(f"Error scanning {symbol}: {error}")
+            continue
 
-    with open(STATE_FILE, "w", encoding="utf-8") as state_file:
-        json.dump(state, state_file, indent=2, sort_keys=True)
-    print(f"Trend Following Scan complete: {QUARTER_KEY} IST")
+        time.sleep(0.15)
+
+    if state_changed:
+        with open(STATE_FILE, "w", encoding="utf-8") as state_file:
+            json.dump(state, state_file, indent=2, sort_keys=True)
+            state_file.write("\n")
+        print("State changed; alerted.json updated")
+    else:
+        print("State unchanged; alerted.json not rewritten")
+
+    print(f"{SCANNER_NAME} complete: scanned={scanned}, alerts_sent={alerts_sent}, state_changed={state_changed}")
+
 
 if __name__ == "__main__":
     main()

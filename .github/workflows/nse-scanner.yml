@@ -1,4 +1,4 @@
-name: NSE Pivot Scanner
+name: EMA Cross Under 8_21
 
 on:
   schedule:
@@ -21,14 +21,18 @@ jobs:
         with:
           python-version: '3.11'
       - run: pip install -r requirements.txt
-      - name: Run scanner once
+      - name: Run EMA Cross Under 8_21
         env:
           DISCORD_WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
         run: python nse_pivot_scanner_v5.py
-      - name: Save state
+      - name: Save state only when changed
         run: |
           git config user.name "scanner-bot"
           git config user.email "bot@scanner.local"
-          git add alerted.json || true
-          git commit -m "update state" || true
-          git push || true
+          if ! git diff --quiet -- alerted.json; then
+            git add alerted.json
+            git commit -m "update EMA Cross Under 8_21 state"
+            git push
+          else
+            echo "State unchanged; no state commit required"
+          fi

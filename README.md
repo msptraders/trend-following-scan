@@ -1,5 +1,5 @@
-# NSE Pivot Scanner
-Monthly pivots: BC,CP,TC,PrevHigh,PrevLow,R125,S125,H3,L3 for Nifty Top 10
-Runs on GitHub Actions every 5 mins during market hours. Set secret DISCORD_WEBHOOK in repo Settings.
+# EMA Cross Under 8_21
 
-<!-- Scheduler reactivation commit: native GitHub Actions schedule -->
+Daily EMA8/EMA21 cross-under scanner using hlc3, with developing daily-candle updates and per-symbol daily alert deduplication.
+
+The existing F&O watchlist and GitHub Actions workflow filename are retained.
