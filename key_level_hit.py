@@ -254,7 +254,8 @@ def send_alert_batches(hits):
         print("DELIVERY FAILED: DISCORD_WEBHOOK is not configured")
         return 0, False
 
-    group_order = {group: index for index, group in enumerate(LEVEL_GROUPS)}
+    display_order = ("CPR", "PrevHigh", "PrevLow", "R125", "S125", "H3", "H4", "L3", "L4")
+    group_order = {group: index for index, group in enumerate(display_order)}
     ordered_hits = sorted(
         hits,
         key=lambda hit: (group_order[hit["group"]], hit["symbol"]),
