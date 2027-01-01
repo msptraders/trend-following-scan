@@ -1,5 +1,5 @@
-# EMA Cross Under 8_21
+# Key Level Hit
 
-Daily EMA8/EMA21 cross-under scanner using hlc3, with developing daily-candle updates and per-symbol daily alert deduplication.
+Quarterly pivot key-level touch scanner. Uses the previous completed quarter's High, Low and Close to calculate PrevHigh, PrevLow, the CPR group (BC/CP/TC), R125, S125, H3, H4, L3 and L4. A developing day's High-Low range determines level hits, with one alert per level group per quarter and a shared one-alert CPR group.
 
-The existing F&O watchlist and GitHub Actions workflow filename are retained.
+The existing F&O watchlist, workflow filename, cron schedule and Discord webhook secret are retained.
