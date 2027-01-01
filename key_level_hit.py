@@ -93,6 +93,29 @@ def load_state():
         return {}, True
 
 
+def valid_symbol_state(record):
+    if not isinstance(record, dict):
+        return False
+    quarter = record.get("quarter")
+    groups = record.get("alerted_groups")
+    if not isinstance(quarter, str) or len(quarter) != 7:
+        return False
+    if quarter[4:] not in ("-Q1", "-Q2", "-Q3", "-Q4") or not quarter[:4].isdigit():
+        return False
+    if not isinstance(groups, dict) or not set(groups).issubset(set(LEVEL_GROUPS)):
+        return False
+    for group, item in groups.items():
+        if not isinstance(item, dict):
+            return False
+        if not isinstance(item.get("level_value"), (int, float)):
+            return False
+        if not isinstance(item.get("alert_date"), str):
+            return False
+        if group == "CPR" and item.get("level_name") not in ("BC", "CP", "TC"):
+            return False
+    return True
+
+
 def get_live_price(symbol):
     """Fallback to the latest one-minute Yahoo close when batch data omits a ticker."""
     history = yf.Ticker(f"{symbol}.NS").history(period="1d", interval="1m")
@@ -284,12 +307,7 @@ def main():
             previous = state.get(symbol)
             # Baseline only for first migration/missing/invalid per-symbol state.
             # A valid state from an earlier quarter follows the normal reset path below.
-            symbol_needs_baseline = (
-                baseline_run
-                or not isinstance(previous, dict)
-                or not isinstance(previous.get("quarter"), str)
-                or not isinstance(previous.get("alerted_groups"), dict)
-            )
+            symbol_needs_baseline = baseline_run or not valid_symbol_state(previous)
             if symbol_needs_baseline:
                 seeded_groups = values["baseline_alerted_groups"]
                 state[symbol] = {
