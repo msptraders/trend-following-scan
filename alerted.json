@@ -299,7 +299,13 @@
     "quarter": "2027-Q1"
   },
   "COALINDIA": {
-    "alerted_groups": {},
+    "alerted_groups": {
+      "CPR": {
+        "alert_date": "2027-01-01",
+        "level_name": "TC",
+        "level_value": 392.48
+      }
+    },
     "quarter": "2027-Q1"
   },
   "COCHINSHIP": {
@@ -475,7 +481,13 @@
     "quarter": "2027-Q1"
   },
   "GODREJCP": {
-    "alerted_groups": {},
+    "alerted_groups": {
+      "CPR": {
+        "alert_date": "2027-01-01",
+        "level_name": "TC",
+        "level_value": 846.7
+      }
+    },
     "quarter": "2027-Q1"
   },
   "GODREJPROP": {
@@ -527,7 +539,13 @@
     "quarter": "2027-Q1"
   },
   "HCLTECH": {
-    "alerted_groups": {},
+    "alerted_groups": {
+      "CPR": {
+        "alert_date": "2027-01-01",
+        "level_name": "TC",
+        "level_value": 1419.27
+      }
+    },
     "quarter": "2027-Q1"
   },
   "HDFCAMC": {
