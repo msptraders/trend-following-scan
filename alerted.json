@@ -964,7 +964,12 @@
     "quarter": "2027-Q1"
   },
   "NYKAA": {
-    "alerted_groups": {},
+    "alerted_groups": {
+      "PrevHigh": {
+        "alert_date": "2027-01-01",
+        "level_value": 387.0
+      }
+    },
     "quarter": "2027-Q1"
   },
   "OBEROIRLTY": {
@@ -1340,7 +1345,13 @@
     "quarter": "2027-Q1"
   },
   "WIPRO": {
-    "alerted_groups": {},
+    "alerted_groups": {
+      "CPR": {
+        "alert_date": "2027-01-01",
+        "level_name": "TC",
+        "level_value": 183.91
+      }
+    },
     "quarter": "2027-Q1"
   },
   "YESBANK": {
