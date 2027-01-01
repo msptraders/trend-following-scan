@@ -247,38 +247,51 @@ def get_quarterly_levels(symbol, live_price, today, current_start, previous_star
     }
 
 
-def send_alert(symbol, group, level_name, values, now):
-    levels = values["levels"]
-    if group == "CPR":
-        detail = (
-            f"{symbol} | Quarterly | CPR Hit: {level_name}\n"
-            f"Price: {values['price']:.2f} | BC: {levels['BC']:.2f} "
-            f"| CP: {levels['CP']:.2f} | TC: {levels['TC']:.2f}"
-        )
-    else:
-        detail = (
-            f"{symbol} | Quarterly | {group} Hit\n"
-            f"Price: {values['price']:.2f} | {group}: {levels[group]:.2f}"
-        )
-    message = (
-        f"{SCANNER_NAME}\n{detail}\n"
-        f"Time: {now.strftime('%Y-%m-%d %H:%M')} IST"
-    )
+def send_alert_batches(hits):
+    if not hits:
+        return 0, True
     if not DISCORD_WEBHOOK:
-        print(f"DELIVERY FAILED: {symbol} {group}: DISCORD_WEBHOOK is not configured")
-        return False
-    try:
-        response = requests.post(
-            DISCORD_WEBHOOK,
-            json={"username": SCANNER_NAME, "content": message},
-            timeout=15,
-        )
-        response.raise_for_status()
-        print(f"ALERT SENT: {symbol} {group}" + (f" ({level_name})" if group == "CPR" else ""))
-        return True
-    except requests.RequestException as error:
-        print(f"DELIVERY FAILED: {symbol} {group}: {error}")
-        return False
+        print("DELIVERY FAILED: DISCORD_WEBHOOK is not configured")
+        return 0, False
+
+    group_order = {group: index for index, group in enumerate(LEVEL_GROUPS)}
+    ordered_hits = sorted(
+        hits,
+        key=lambda hit: (group_order[hit["group"]], hit["symbol"]),
+    )
+    delivered = 0
+    for batch_start in range(0, len(ordered_hits), 10):
+        batch = ordered_hits[batch_start:batch_start + 10]
+        embeds = []
+        for hit in batch:
+            level_name = (
+                f"CPR {hit['level_name']}" if hit["group"] == "CPR"
+                else hit["group"]
+            )
+            embeds.append({
+                "description": (
+                    f"**{hit['symbol']}** has tested quarterly **{level_name}**."
+                ),
+                "color": 15158332,
+            })
+        try:
+            response = requests.post(
+                DISCORD_WEBHOOK,
+                json={"username": SCANNER_NAME, "embeds": embeds},
+                timeout=15,
+            )
+            response.raise_for_status()
+            delivered += len(batch)
+            for hit in batch:
+                print(
+                    f"ALERT SENT: {hit['symbol']} {hit['level_name'] if hit['group'] == 'CPR' else hit['group']}"
+                )
+        except requests.RequestException as error:
+            print(
+                f"DELIVERY FAILED: embed batch {batch_start // 10 + 1}: {error}"
+            )
+            return delivered, False
+    return delivered, True
 
 
 def main():
@@ -290,6 +303,7 @@ def main():
     state_changed = False
     alerts_sent = 0
     scanned = 0
+    pending_hits = []
 
     if baseline_run:
         print("BASELINE MODE: legacy/missing state detected; no alerts will be sent")
@@ -350,30 +364,55 @@ def main():
                 level_name, level_value = min(
                     cpr_hits, key=lambda item: abs(item[1] - values["price"])
                 )
-                if send_alert(symbol, "CPR", level_name, values, now):
-                    alerted["CPR"] = {
-                        "level_name": level_name,
-                        "level_value": round(level_value, 2),
-                        "alert_date": today.isoformat(),
-                    }
-                    alerts_sent += 1
-                    state_changed = True
+                pending_hits.append({
+                    "symbol": symbol,
+                    "group": "CPR",
+                    "level_name": level_name,
+                    "level_value": round(level_value, 2),
+                    "price": values["price"],
+                })
+                print(
+                    f"HIT: {symbol} CPR {level_name} "
+                    f"level_value={level_value:.2f} price={values['price']:.2f}"
+                )
 
             for group in ("PrevHigh", "PrevLow", "R125", "S125", "H3", "H4", "L3", "L4"):
                 level_value = levels[group]
                 if group in alerted or not (day_low <= level_value <= day_high):
                     continue
-                if send_alert(symbol, group, group, values, now):
-                    alerted[group] = {
-                        "level_value": round(level_value, 2),
-                        "alert_date": today.isoformat(),
-                    }
-                    alerts_sent += 1
-                    state_changed = True
+                pending_hits.append({
+                    "symbol": symbol,
+                    "group": group,
+                    "level_name": group,
+                    "level_value": round(level_value, 2),
+                    "price": values["price"],
+                })
+                print(
+                    f"HIT: {symbol} {group} "
+                    f"level_value={level_value:.2f} price={values['price']:.2f}"
+                )
 
         except Exception as error:
             print(f"ERROR {symbol}: {error}")
         time.sleep(0.15)
+
+    delivered_hits, delivery_complete = send_alert_batches(pending_hits)
+    alerts_sent = delivered_hits
+    if delivery_complete and pending_hits:
+        for hit in pending_hits:
+            alerted_groups = state[hit["symbol"]]["alerted_groups"]
+            if hit["group"] == "CPR":
+                alerted_groups["CPR"] = {
+                    "level_name": hit["level_name"],
+                    "level_value": hit["level_value"],
+                    "alert_date": today.isoformat(),
+                }
+            else:
+                alerted_groups[hit["group"]] = {
+                    "level_value": hit["level_value"],
+                    "alert_date": today.isoformat(),
+                }
+        state_changed = True
 
     if state_changed:
         with open(STATE_FILE, "w", encoding="utf-8") as handle:
