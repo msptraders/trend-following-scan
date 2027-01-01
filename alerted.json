@@ -1035,7 +1035,12 @@
     "quarter": "2027-Q1"
   },
   "POLICYBZR": {
-    "alerted_groups": {},
+    "alerted_groups": {
+      "PrevHigh": {
+        "alert_date": "2027-01-01",
+        "level_value": 1279.6
+      }
+    },
     "quarter": "2027-Q1"
   },
   "POLYCAB": {
