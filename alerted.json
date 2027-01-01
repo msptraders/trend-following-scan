@@ -539,7 +539,13 @@
     "quarter": "2027-Q1"
   },
   "HDFCLIFE": {
-    "alerted_groups": {},
+    "alerted_groups": {
+      "CPR": {
+        "alert_date": "2027-01-01",
+        "level_name": "TC",
+        "level_value": 572.82
+      }
+    },
     "quarter": "2027-Q1"
   },
   "HEROMOTOCO": {
@@ -616,7 +622,13 @@
     "quarter": "2027-Q1"
   },
   "INDIGO": {
-    "alerted_groups": {},
+    "alerted_groups": {
+      "CPR": {
+        "alert_date": "2027-01-01",
+        "level_name": "TC",
+        "level_value": 5304.4
+      }
+    },
     "quarter": "2027-Q1"
   },
   "INDUSINDBK": {
@@ -826,7 +838,13 @@
     "quarter": "2027-Q1"
   },
   "MARUTI": {
-    "alerted_groups": {},
+    "alerted_groups": {
+      "CPR": {
+        "alert_date": "2027-01-01",
+        "level_name": "TC",
+        "level_value": 12805.0
+      }
+    },
     "quarter": "2027-Q1"
   },
   "MAXHEALTH": {
