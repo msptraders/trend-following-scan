@@ -1,1298 +1,1331 @@
 {
   "360ONE": {
-    "ema21": 1253.085472048429,
-    "ema8": 1273.8108598940175,
-    "last_alert_date": null,
-    "side": "above"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "ABB": {
-    "ema21": 7443.511013027656,
-    "ema8": 7531.269162192566,
-    "last_alert_date": null,
-    "side": "above"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "ABCAPITAL": {
-    "ema21": 406.46204242901894,
-    "ema8": 405.203137534461,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "ACUTAAS": {
-    "ema21": 4277.061306253259,
-    "ema8": 4337.12949185728,
-    "last_alert_date": null,
-    "side": "above"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "ADANIENSOL": {
-    "ema21": 1288.6408315877477,
-    "ema8": 1247.1566911003476,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "ADANIENT": {
-    "ema21": 2377.4301156752895,
-    "ema8": 2270.9376639970933,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "ADANIGREEN": {
-    "ema21": 1128.625570448833,
-    "ema8": 1069.2466715520488,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "ADANIPORTS": {
-    "ema21": 1847.48015089137,
-    "ema8": 1833.4452497557365,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {
+      "CPR": {
+        "alert_date": "2027-01-01",
+        "baseline": true,
+        "level_name": "BC",
+        "level_value": 1826.6
+      }
+    },
+    "quarter": "2027-Q1"
   },
   "ADANIPOWER": {
-    "ema21": 190.4144029200632,
-    "ema8": 186.9208056645327,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "ALKEM": {
-    "ema21": 5238.3215379268795,
-    "ema8": 5279.702119782714,
-    "last_alert_date": null,
-    "side": "above"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "AMBER": {
-    "ema21": 6488.267971624463,
-    "ema8": 6315.949775130919,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "AMBUJACEM": {
-    "ema21": 343.1275353152913,
-    "ema8": 327.76267644191444,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "ANANDRATHI": {
-    "ema21": 2457.7397223533867,
-    "ema8": 2481.9409848568666,
-    "last_alert_date": null,
-    "side": "above"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "ANGELONE": {
-    "ema21": 382.2984228545837,
-    "ema8": 385.86545210573183,
-    "last_alert_date": null,
-    "side": "above"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "APARINDS": {
-    "ema21": 14964.324935424032,
-    "ema8": 14765.960137735938,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "APLAPOLLO": {
-    "ema21": 1633.6512725745367,
-    "ema8": 1582.6624326095568,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "APOLLOHOSP": {
-    "ema21": 9410.600952169863,
-    "ema8": 9517.216076251842,
-    "last_alert_date": null,
-    "side": "above"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "ASHOKLEY": {
-    "ema21": 143.70899420644182,
-    "ema8": 137.42555118441865,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "ASIANPAINT": {
-    "ema21": 2517.30258121844,
-    "ema8": 2479.5926249437866,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {
+      "CPR": {
+        "alert_date": "2027-01-01",
+        "baseline": true,
+        "level_name": "BC",
+        "level_value": 2441.3
+      }
+    },
+    "quarter": "2027-Q1"
   },
   "ASTRAL": {
-    "ema21": 1182.2553586082279,
-    "ema8": 1133.8031485151544,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {
+      "PrevLow": {
+        "alert_date": "2027-01-01",
+        "baseline": true,
+        "level_value": 1087.0
+      }
+    },
+    "quarter": "2027-Q1"
   },
   "ATHERENERG": {
-    "ema21": 2073.615578652138,
-    "ema8": 2117.448412388438,
-    "last_alert_date": null,
-    "side": "above"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "AUBANK": {
-    "ema21": 959.5333197896837,
-    "ema8": 958.7682417992124,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {
+      "CPR": {
+        "alert_date": "2027-01-01",
+        "baseline": true,
+        "level_name": "TC",
+        "level_value": 957.47
+      }
+    },
+    "quarter": "2027-Q1"
   },
   "AUROPHARMA": {
-    "ema21": 1904.2400627999475,
-    "ema8": 1925.891438809157,
-    "last_alert_date": null,
-    "side": "above"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "AXISBANK": {
-    "ema21": 1404.0817383942028,
-    "ema8": 1403.4476849935768,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "BAJAJ-AUTO": {
-    "ema21": 10481.556315327969,
-    "ema8": 10555.759266277062,
-    "last_alert_date": null,
-    "side": "above"
+    "alerted_groups": {
+      "CPR": {
+        "alert_date": "2027-01-01",
+        "baseline": true,
+        "level_name": "TC",
+        "level_value": 10695.0
+      }
+    },
+    "quarter": "2027-Q1"
   },
   "BAJAJFINSV": {
-    "ema21": 1832.3746338372898,
-    "ema8": 1822.6623336652185,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {
+      "CPR": {
+        "alert_date": "2027-01-01",
+        "baseline": true,
+        "level_name": "BC",
+        "level_value": 1807.4
+      }
+    },
+    "quarter": "2027-Q1"
   },
   "BAJFINANCE": {
-    "ema21": 1084.2808854490765,
-    "ema8": 1089.5903679639441,
-    "last_alert_date": null,
-    "side": "above"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "BANDHANBNK": {
-    "ema21": 153.8246450734584,
-    "ema8": 149.33892990609343,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "BANKBARODA": {
-    "ema21": 288.32210165944167,
-    "ema8": 290.45005474311563,
-    "last_alert_date": null,
-    "side": "above"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "BANKINDIA": {
-    "ema21": 163.02474932632177,
-    "ema8": 160.8349358262942,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {
+      "CPR": {
+        "alert_date": "2027-01-01",
+        "baseline": true,
+        "level_name": "TC",
+        "level_value": 158.07
+      }
+    },
+    "quarter": "2027-Q1"
   },
   "BDL": {
-    "ema21": 1101.4399360399839,
-    "ema8": 1087.9722453995882,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {
+      "CPR": {
+        "alert_date": "2027-01-01",
+        "baseline": true,
+        "level_name": "TC",
+        "level_value": 1073.47
+      }
+    },
+    "quarter": "2027-Q1"
   },
   "BEL": {
-    "ema21": 411.94999913060946,
-    "ema8": 408.5844978526259,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {
+      "CPR": {
+        "alert_date": "2027-01-01",
+        "baseline": true,
+        "level_name": "TC",
+        "level_value": 401.77
+      }
+    },
+    "quarter": "2027-Q1"
   },
   "BHARATFORG": {
-    "ema21": 1852.8096325985157,
-    "ema8": 1843.6323848912252,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {
+      "CPR": {
+        "alert_date": "2027-01-01",
+        "baseline": true,
+        "level_name": "TC",
+        "level_value": 1841.12
+      }
+    },
+    "quarter": "2027-Q1"
   },
   "BHARTIARTL": {
-    "ema21": 2000.7892135055242,
-    "ema8": 1970.9154023247193,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {
+      "CPR": {
+        "alert_date": "2027-01-01",
+        "baseline": true,
+        "level_name": "CP",
+        "level_value": 1952.07
+      }
+    },
+    "quarter": "2027-Q1"
   },
   "BHEL": {
-    "ema21": 441.033302100793,
-    "ema8": 442.8379650636547,
-    "last_alert_date": null,
-    "side": "above"
+    "alerted_groups": {
+      "CPR": {
+        "alert_date": "2027-01-01",
+        "baseline": true,
+        "level_name": "TC",
+        "level_value": 435.78
+      }
+    },
+    "quarter": "2027-Q1"
   },
   "BIOCON": {
-    "ema21": 415.0994485127121,
-    "ema8": 429.3552577798547,
-    "last_alert_date": null,
-    "side": "above"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "BLUESTARCO": {
-    "ema21": 1678.7452634978747,
-    "ema8": 1635.080122521995,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "BOSCHLTD": {
-    "ema21": 2806.049913952918,
-    "ema8": 2842.7297518817095,
-    "last_alert_date": null,
-    "side": "above"
+    "alerted_groups": {
+      "CPR": {
+        "alert_date": "2027-01-01",
+        "baseline": true,
+        "level_name": "TC",
+        "level_value": 2804.79
+      }
+    },
+    "quarter": "2027-Q1"
   },
   "BPCL": {
-    "ema21": 295.98446445538235,
-    "ema8": 293.3248203881666,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "BRITANNIA": {
-    "ema21": 4783.087280691271,
-    "ema8": 4691.027510864778,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "BSE": {
-    "ema21": 4112.676916763286,
-    "ema8": 4163.249157056123,
-    "last_alert_date": null,
-    "side": "above"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "CAMS": {
-    "ema21": 720.6818404099785,
-    "ema8": 710.0516365242196,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {
+      "CPR": {
+        "alert_date": "2027-01-01",
+        "baseline": true,
+        "level_name": "TC",
+        "level_value": 703.08
+      }
+    },
+    "quarter": "2027-Q1"
   },
   "CANBK": {
-    "ema21": 125.73104222055109,
-    "ema8": 122.44935258225125,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "CDSL": {
-    "ema21": 1377.27054083669,
-    "ema8": 1350.534314223617,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {
+      "CPR": {
+        "alert_date": "2027-01-01",
+        "baseline": true,
+        "level_name": "BC",
+        "level_value": 1335.05
+      }
+    },
+    "quarter": "2027-Q1"
   },
   "CGPOWER": {
-    "ema21": 786.1805218990569,
-    "ema8": 769.5670624386375,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "CHOLAFIN": {
-    "ema21": 1750.3401313808445,
-    "ema8": 1739.643118788381,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "CIPLA": {
-    "ema21": 1503.1825523604687,
-    "ema8": 1518.4996176247744,
-    "last_alert_date": null,
-    "side": "above"
+    "alerted_groups": {
+      "CPR": {
+        "alert_date": "2027-01-01",
+        "baseline": true,
+        "level_name": "TC",
+        "level_value": 1490.15
+      }
+    },
+    "quarter": "2027-Q1"
   },
   "COALINDIA": {
-    "ema21": 386.68513116613417,
-    "ema8": 384.5932223707917,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "COCHINSHIP": {
-    "ema21": 1089.911470581751,
-    "ema8": 1060.1637754735282,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "COFORGE": {
-    "ema21": 2228.6504822889224,
-    "ema8": 2261.860816847621,
-    "last_alert_date": null,
-    "side": "above"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "COLPAL": {
-    "ema21": 1665.1208037065328,
-    "ema8": 1617.6942332050119,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "CONCOR": {
-    "ema21": 404.50646070258017,
-    "ema8": 395.90260508143626,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {
+      "PrevLow": {
+        "alert_date": "2027-01-01",
+        "baseline": true,
+        "level_value": 384.85
+      }
+    },
+    "quarter": "2027-Q1"
   },
   "COROMANDEL": {
-    "ema21": 2020.034122241867,
-    "ema8": 2033.5368952303525,
-    "last_alert_date": null,
-    "side": "above"
+    "alerted_groups": {
+      "CPR": {
+        "alert_date": "2027-01-01",
+        "baseline": true,
+        "level_name": "TC",
+        "level_value": 1956.65
+      }
+    },
+    "quarter": "2027-Q1"
   },
   "CROMPTON": {
-    "ema21": 211.95756245212038,
-    "ema8": 214.00914795272882,
-    "last_alert_date": null,
-    "side": "above"
+    "alerted_groups": {
+      "CPR": {
+        "alert_date": "2027-01-01",
+        "baseline": true,
+        "level_name": "TC",
+        "level_value": 211.78
+      }
+    },
+    "quarter": "2027-Q1"
   },
   "CUB": {
-    "ema21": 203.10329812202085,
-    "ema8": 194.388202876746,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "CUMMINSIND": {
-    "ema21": 4265.119252047462,
-    "ema8": 4249.360776102708,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {
+      "CPR": {
+        "alert_date": "2027-01-01",
+        "baseline": true,
+        "level_name": "TC",
+        "level_value": 4211.07
+      }
+    },
+    "quarter": "2027-Q1"
   },
   "DABUR": {
-    "ema21": 386.3218964464976,
-    "ema8": 377.7532710138611,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "DATAPATTNS": {
-    "ema21": 4900.310019197509,
-    "ema8": 5077.630556061151,
-    "last_alert_date": null,
-    "side": "above"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "DELHIVERY": {
-    "ema21": 459.0300260588191,
-    "ema8": 457.2201989500504,
-    "last_alert_date": "2027-01-01",
-    "side": "below"
+    "alerted_groups": {
+      "CPR": {
+        "alert_date": "2027-01-01",
+        "baseline": true,
+        "level_name": "CP",
+        "level_value": 436.55
+      },
+      "L3": {
+        "alert_date": "2027-01-01",
+        "baseline": true,
+        "level_value": 432.0
+      }
+    },
+    "quarter": "2027-Q1"
   },
   "DIVISLAB": {
-    "ema21": 12667.884626456245,
-    "ema8": 12990.670436563965,
-    "last_alert_date": null,
-    "side": "above"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "DIXON": {
-    "ema21": 12351.84273178611,
-    "ema8": 11946.44087419485,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "DLF": {
-    "ema21": 784.5011906735949,
-    "ema8": 783.9495305631543,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "DMART": {
-    "ema21": 3490.495275082795,
-    "ema8": 3478.108894013503,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {
+      "CPR": {
+        "alert_date": "2027-01-01",
+        "baseline": true,
+        "level_name": "BC",
+        "level_value": 3491.15
+      }
+    },
+    "quarter": "2027-Q1"
   },
   "DRREDDY": {
-    "ema21": 1354.9199020635363,
-    "ema8": 1336.2124617831946,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {
+      "CPR": {
+        "alert_date": "2027-01-01",
+        "baseline": true,
+        "level_name": "BC",
+        "level_value": 1309.75
+      }
+    },
+    "quarter": "2027-Q1"
   },
   "EICHERMOT": {
-    "ema21": 8327.217915016354,
-    "ema8": 8472.529358368107,
-    "last_alert_date": null,
-    "side": "above"
+    "alerted_groups": {
+      "PrevHigh": {
+        "alert_date": "2027-01-01",
+        "baseline": true,
+        "level_value": 8530.0
+      }
+    },
+    "quarter": "2027-Q1"
   },
   "ENRIN": {
-    "ema21": 3319.285561286826,
-    "ema8": 3334.2106639042995,
-    "last_alert_date": null,
-    "side": "above"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "ETERNAL": {
-    "ema21": 400.6672286913371,
-    "ema8": 410.8823912431235,
-    "last_alert_date": null,
-    "side": "above"
+    "alerted_groups": {
+      "PrevHigh": {
+        "alert_date": "2027-01-01",
+        "baseline": true,
+        "level_value": 417.0
+      }
+    },
+    "quarter": "2027-Q1"
   },
   "FEDERALBNK": {
-    "ema21": 344.8389115394446,
-    "ema8": 341.04440661090626,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "FORCEMOT": {
-    "ema21": 25250.909287635764,
-    "ema8": 26749.18029355529,
-    "last_alert_date": null,
-    "side": "above"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "FORTIS": {
-    "ema21": 884.3407861324537,
-    "ema8": 906.1774287510801,
-    "last_alert_date": null,
-    "side": "above"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "GAIL": {
-    "ema21": 185.19336032540176,
-    "ema8": 181.8624036556011,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {
+      "CPR": {
+        "alert_date": "2027-01-01",
+        "baseline": true,
+        "level_name": "BC",
+        "level_value": 181.85
+      }
+    },
+    "quarter": "2027-Q1"
   },
   "GLENMARK": {
-    "ema21": 3159.733172076606,
-    "ema8": 3304.0645366416684,
-    "last_alert_date": null,
-    "side": "above"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "GMRAIRPORT": {
-    "ema21": 94.17164660597388,
-    "ema8": 92.17882450415934,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "GODREJCP": {
-    "ema21": 874.4192578094062,
-    "ema8": 854.0593902860578,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "GODREJPROP": {
-    "ema21": 1818.5457066964127,
-    "ema8": 1789.1830392534594,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {
+      "CPR": {
+        "alert_date": "2027-01-01",
+        "baseline": true,
+        "level_name": "BC",
+        "level_value": 1756.7
+      }
+    },
+    "quarter": "2027-Q1"
   },
   "GRASIM": {
-    "ema21": 3115.760865126183,
-    "ema8": 3119.6514605222933,
-    "last_alert_date": null,
-    "side": "above"
+    "alerted_groups": {
+      "CPR": {
+        "alert_date": "2027-01-01",
+        "baseline": true,
+        "level_name": "TC",
+        "level_value": 3128.53
+      }
+    },
+    "quarter": "2027-Q1"
   },
   "GVT&D": {
-    "ema21": 4127.163079743729,
-    "ema8": 4038.5985230738834,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {
+      "CPR": {
+        "alert_date": "2027-01-01",
+        "baseline": true,
+        "level_name": "TC",
+        "level_value": 3965.17
+      }
+    },
+    "quarter": "2027-Q1"
   },
   "HAL": {
-    "ema21": 5446.931095028998,
-    "ema8": 5479.766514188075,
-    "last_alert_date": null,
-    "side": "above"
+    "alerted_groups": {
+      "CPR": {
+        "alert_date": "2027-01-01",
+        "baseline": true,
+        "level_name": "TC",
+        "level_value": 5376.05
+      }
+    },
+    "quarter": "2027-Q1"
   },
   "HAVELLS": {
-    "ema21": 1065.3456625502474,
-    "ema8": 1037.7804843208326,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "HCLTECH": {
-    "ema21": 1437.9608169340218,
-    "ema8": 1422.518826190956,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "HDFCAMC": {
-    "ema21": 2660.6334277614746,
-    "ema8": 2666.651024615835,
-    "last_alert_date": null,
-    "side": "above"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "HDFCBANK": {
-    "ema21": 852.2178726274004,
-    "ema8": 851.0949370293572,
-    "last_alert_date": "2027-01-01",
-    "side": "below"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "HDFCLIFE": {
-    "ema21": 587.2230335479182,
-    "ema8": 586.4393697382006,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "HEROMOTOCO": {
-    "ema21": 5323.7518418382615,
-    "ema8": 5287.876964575403,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {
+      "CPR": {
+        "alert_date": "2027-01-01",
+        "baseline": true,
+        "level_name": "BC",
+        "level_value": 5336.5
+      }
+    },
+    "quarter": "2027-Q1"
   },
   "HINDALCO": {
-    "ema21": 913.5664292449737,
-    "ema8": 908.0049409727216,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {
+      "CPR": {
+        "alert_date": "2027-01-01",
+        "baseline": true,
+        "level_name": "TC",
+        "level_value": 909.65
+      }
+    },
+    "quarter": "2027-Q1"
   },
   "HINDPETRO": {
-    "ema21": 389.14291503349864,
-    "ema8": 392.0502278845046,
-    "last_alert_date": null,
-    "side": "above"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "HINDUNILVR": {
-    "ema21": 2140.5219813821964,
-    "ema8": 2135.618388004287,
-    "last_alert_date": "2026-12-31",
-    "side": "below"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "HINDZINC": {
-    "ema21": 533.170187895136,
-    "ema8": 528.0786960380278,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "HYUNDAI": {
-    "ema21": 1892.123858651652,
-    "ema8": 1838.6236251982314,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "ICICIBANK": {
-    "ema21": 1631.6983289009934,
-    "ema8": 1634.923333138911,
-    "last_alert_date": null,
-    "side": "above"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "ICICIGI": {
-    "ema21": 1682.301128993787,
-    "ema8": 1693.5084629088103,
-    "last_alert_date": null,
-    "side": "above"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "ICICILIFE": {
-    "ema21": 452.99183209419897,
-    "ema8": 445.5281069596348,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "IDEA": {
-    "ema21": 11.015438339239193,
-    "ema8": 10.473453328713578,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "IDFCFIRSTB": {
-    "ema21": 81.61567473626877,
-    "ema8": 80.7113299182559,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {
+      "CPR": {
+        "alert_date": "2027-01-01",
+        "baseline": true,
+        "level_name": "TC",
+        "level_value": 80.29
+      }
+    },
+    "quarter": "2027-Q1"
   },
   "INDHOTEL": {
-    "ema21": 898.7650359489343,
-    "ema8": 904.757976963266,
-    "last_alert_date": null,
-    "side": "above"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "INDIANB": {
-    "ema21": 887.0453885329758,
-    "ema8": 863.046713615331,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "INDIGO": {
-    "ema21": 5469.229946532449,
-    "ema8": 5393.107090709305,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "INDUSINDBK": {
-    "ema21": 982.3314545368179,
-    "ema8": 999.5456276534997,
-    "last_alert_date": null,
-    "side": "above"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "INDUSTOWER": {
-    "ema21": 368.96992397405006,
-    "ema8": 361.7427858697829,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "INFY": {
-    "ema21": 1122.3304674702536,
-    "ema8": 1097.3240344693768,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "IOC": {
-    "ema21": 145.183283840797,
-    "ema8": 145.66535260972103,
-    "last_alert_date": null,
-    "side": "above"
+    "alerted_groups": {
+      "CPR": {
+        "alert_date": "2027-01-01",
+        "baseline": true,
+        "level_name": "TC",
+        "level_value": 144.33
+      }
+    },
+    "quarter": "2027-Q1"
   },
   "IRFC": {
-    "ema21": 77.41166616717733,
-    "ema8": 75.83144530148218,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "ITC": {
-    "ema21": 298.4281040266258,
-    "ema8": 297.76939579147813,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "JINDALSTEL": {
-    "ema21": 1100.5649978528268,
-    "ema8": 1089.7467120913664,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {
+      "CPR": {
+        "alert_date": "2027-01-01",
+        "baseline": true,
+        "level_name": "BC",
+        "level_value": 1088.15
+      }
+    },
+    "quarter": "2027-Q1"
   },
   "JIOFIN": {
-    "ema21": 207.83669604690493,
-    "ema8": 202.08138294306536,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "JSWENERGY": {
-    "ema21": 487.60912362044405,
-    "ema8": 484.0247835447175,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {
+      "CPR": {
+        "alert_date": "2027-01-01",
+        "baseline": true,
+        "level_name": "BC",
+        "level_value": 483.05
+      }
+    },
+    "quarter": "2027-Q1"
   },
   "JSWSTEEL": {
-    "ema21": 1310.1489582830775,
-    "ema8": 1305.2287979830783,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {
+      "CPR": {
+        "alert_date": "2027-01-01",
+        "baseline": true,
+        "level_name": "TC",
+        "level_value": 1292.73
+      }
+    },
+    "quarter": "2027-Q1"
   },
   "JUBLFOOD": {
-    "ema21": 414.97842501231776,
-    "ema8": 408.4203342196234,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {
+      "PrevLow": {
+        "alert_date": "2027-01-01",
+        "baseline": true,
+        "level_value": 397.3
+      }
+    },
+    "quarter": "2027-Q1"
   },
   "KALYANKJIL": {
-    "ema21": 696.3524079539811,
-    "ema8": 705.0139986871807,
-    "last_alert_date": null,
-    "side": "above"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "KARURVYSYA": {
-    "ema21": 321.7734332950172,
-    "ema8": 308.15894603517404,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "KAYNES": {
-    "ema21": 2632.3541034761765,
-    "ema8": 2500.8682234352245,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {
+      "PrevLow": {
+        "alert_date": "2027-01-01",
+        "baseline": true,
+        "level_value": 2301.0
+      }
+    },
+    "quarter": "2027-Q1"
   },
   "KEI": {
-    "ema21": 3677.600455165803,
-    "ema8": 3596.612948425094,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {
+      "CPR": {
+        "alert_date": "2027-01-01",
+        "baseline": true,
+        "level_name": "TC",
+        "level_value": 3660.6
+      }
+    },
+    "quarter": "2027-Q1"
   },
   "KFINTECH": {
-    "ema21": 979.6437076757023,
-    "ema8": 987.6394080018564,
-    "last_alert_date": null,
-    "side": "above"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "KOTAKBANK": {
-    "ema21": 513.5230274015468,
-    "ema8": 516.2802278884176,
-    "last_alert_date": null,
-    "side": "above"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "KPITTECH": {
-    "ema21": 543.1293463745742,
-    "ema8": 540.0986457522778,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {
+      "CPR": {
+        "alert_date": "2027-01-01",
+        "baseline": true,
+        "level_name": "BC",
+        "level_value": 534.55
+      }
+    },
+    "quarter": "2027-Q1"
   },
   "LAURUSLABS": {
-    "ema21": 2702.4396768523256,
-    "ema8": 2743.6934365985376,
-    "last_alert_date": null,
-    "side": "above"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "LICHSGFIN": {
-    "ema21": 565.2297183292557,
-    "ema8": 557.5673135272717,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {
+      "CPR": {
+        "alert_date": "2027-01-01",
+        "baseline": true,
+        "level_name": "BC",
+        "level_value": 555.5
+      }
+    },
+    "quarter": "2027-Q1"
   },
   "LICI": {
-    "ema21": 404.0974456923959,
-    "ema8": 399.8817848947827,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {
+      "CPR": {
+        "alert_date": "2027-01-01",
+        "baseline": true,
+        "level_name": "TC",
+        "level_value": 391.83
+      }
+    },
+    "quarter": "2027-Q1"
   },
   "LODHA": {
-    "ema21": 1225.81721221248,
-    "ema8": 1233.0325345430979,
-    "last_alert_date": null,
-    "side": "above"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "LT": {
-    "ema21": 4200.204829920387,
-    "ema8": 4213.8430783595195,
-    "last_alert_date": null,
-    "side": "above"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "LTF": {
-    "ema21": 265.39236928602617,
-    "ema8": 263.3663013549781,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {
+      "CPR": {
+        "alert_date": "2027-01-01",
+        "baseline": true,
+        "level_name": "BC",
+        "level_value": 260.8
+      }
+    },
+    "quarter": "2027-Q1"
   },
   "LTM": {
-    "ema21": 4210.060431795436,
-    "ema8": 4131.9851077287485,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "LUPIN": {
-    "ema21": 2118.3068439072426,
-    "ema8": 2126.3397340644456,
-    "last_alert_date": null,
-    "side": "above"
+    "alerted_groups": {
+      "CPR": {
+        "alert_date": "2027-01-01",
+        "baseline": true,
+        "level_name": "CP",
+        "level_value": 2097.37
+      }
+    },
+    "quarter": "2027-Q1"
   },
   "M&M": {
-    "ema21": 3440.1869480195273,
-    "ema8": 3464.2060622022855,
-    "last_alert_date": null,
-    "side": "above"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "MAHABANK": {
-    "ema21": 91.51170370637215,
-    "ema8": 87.87046378536549,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "MANAPPURAM": {
-    "ema21": 256.3921814252962,
-    "ema8": 246.74696344865075,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "MANKIND": {
-    "ema21": 2779.2504174232536,
-    "ema8": 2816.6405756303975,
-    "last_alert_date": null,
-    "side": "above"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "MARICO": {
-    "ema21": 939.3447552019932,
-    "ema8": 943.8923710664274,
-    "last_alert_date": null,
-    "side": "above"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "MARUTI": {
-    "ema21": 13288.464432126664,
-    "ema8": 13135.98106846405,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "MAXHEALTH": {
-    "ema21": 1091.482642933914,
-    "ema8": 1108.3884026281014,
-    "last_alert_date": null,
-    "side": "above"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "MAZDOCK": {
-    "ema21": 1885.7083925802046,
-    "ema8": 1871.462886946771,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "MCX": {
-    "ema21": 3932.6108036856467,
-    "ema8": 3935.28946446012,
-    "last_alert_date": "2026-12-31",
-    "side": "above"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "MFSL": {
-    "ema21": 1406.9887835110003,
-    "ema8": 1411.6794855804799,
-    "last_alert_date": null,
-    "side": "above"
+    "alerted_groups": {
+      "CPR": {
+        "alert_date": "2027-01-01",
+        "baseline": true,
+        "level_name": "TC",
+        "level_value": 1396.7
+      }
+    },
+    "quarter": "2027-Q1"
   },
   "MOTHERSON": {
-    "ema21": 165.89797141171368,
-    "ema8": 165.6116309801529,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {
+      "CPR": {
+        "alert_date": "2027-01-01",
+        "baseline": true,
+        "level_name": "TC",
+        "level_value": 163.87
+      }
+    },
+    "quarter": "2027-Q1"
   },
   "MOTILALOFS": {
-    "ema21": 1288.6277985538256,
-    "ema8": 1326.058643751612,
-    "last_alert_date": null,
-    "side": "above"
+    "alerted_groups": {
+      "PrevHigh": {
+        "alert_date": "2027-01-01",
+        "baseline": true,
+        "level_value": 1358.9
+      }
+    },
+    "quarter": "2027-Q1"
   },
   "MPHASIS": {
-    "ema21": 2362.456732481548,
-    "ema8": 2302.735551423567,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "MUTHOOTFIN": {
-    "ema21": 2492.3430010505226,
-    "ema8": 2456.2298067278766,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "NAM-INDIA": {
-    "ema21": 996.835844155057,
-    "ema8": 983.7253020210803,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {
+      "CPR": {
+        "alert_date": "2027-01-01",
+        "baseline": true,
+        "level_name": "CP",
+        "level_value": 994.38
+      }
+    },
+    "quarter": "2027-Q1"
   },
   "NATIONALUM": {
-    "ema21": 294.5953999920475,
-    "ema8": 287.094263181105,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "NAUKRI": {
-    "ema21": 1202.5620412788721,
-    "ema8": 1173.2835126877167,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "NAVINFLUOR": {
-    "ema21": 11345.748865697442,
-    "ema8": 11524.721773111803,
-    "last_alert_date": null,
-    "side": "above"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "NBCC": {
-    "ema21": 72.29544774389083,
-    "ema8": 70.45588974628457,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "NESTLEIND": {
-    "ema21": 1295.282205579743,
-    "ema8": 1293.1788319787784,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {
+      "CPR": {
+        "alert_date": "2027-01-01",
+        "baseline": true,
+        "level_name": "TC",
+        "level_value": 1282.28
+      }
+    },
+    "quarter": "2027-Q1"
   },
   "NHPC": {
-    "ema21": 77.00946090358943,
-    "ema8": 76.98668633565657,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {
+      "CPR": {
+        "alert_date": "2027-01-01",
+        "baseline": true,
+        "level_name": "TC",
+        "level_value": 77.05
+      }
+    },
+    "quarter": "2027-Q1"
   },
   "NMDC": {
-    "ema21": 65.64395985245683,
-    "ema8": 64.27408278795004,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "NTPC": {
-    "ema21": 318.0021093218223,
-    "ema8": 316.1153129607235,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {
+      "CPR": {
+        "alert_date": "2027-01-01",
+        "baseline": true,
+        "level_name": "BC",
+        "level_value": 313.7
+      }
+    },
+    "quarter": "2027-Q1"
   },
   "NYKAA": {
-    "ema21": 374.4350485544636,
-    "ema8": 379.5290212765427,
-    "last_alert_date": null,
-    "side": "above"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "OBEROIRLTY": {
-    "ema21": 1801.9060864504645,
-    "ema8": 1753.4299341273606,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {
+      "CPR": {
+        "alert_date": "2027-01-01",
+        "baseline": true,
+        "level_name": "TC",
+        "level_value": 1723.62
+      }
+    },
+    "quarter": "2027-Q1"
   },
   "OFSS": {
-    "ema21": 9426.807658348585,
-    "ema8": 9246.15416731945,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "OIL": {
-    "ema21": 425.2639734454026,
-    "ema8": 422.25224710816946,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "ONGC": {
-    "ema21": 218.49175557278346,
-    "ema8": 216.66301761548192,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "PAGEIND": {
-    "ema21": 30436.570893442,
-    "ema8": 29558.80227274732,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "PATANJALI": {
-    "ema21": 316.16328398481363,
-    "ema8": 277.11428118797994,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "PAYTM": {
-    "ema21": 1680.5497267263793,
-    "ema8": 1666.09139647118,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "PERSISTENT": {
-    "ema21": 6206.338394223536,
-    "ema8": 6180.743086182872,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "PETRONET": {
-    "ema21": 335.066271220765,
-    "ema8": 336.0272835685705,
-    "last_alert_date": null,
-    "side": "above"
+    "alerted_groups": {
+      "CPR": {
+        "alert_date": "2027-01-01",
+        "baseline": true,
+        "level_name": "TC",
+        "level_value": 330.09
+      }
+    },
+    "quarter": "2027-Q1"
   },
   "PFC": {
-    "ema21": 312.9291666060001,
-    "ema8": 307.8702861068581,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "PGEL": {
-    "ema21": 548.3813509665797,
-    "ema8": 537.3940846759162,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "PHOENIXLTD": {
-    "ema21": 2293.053844315611,
-    "ema8": 2342.694711712011,
-    "last_alert_date": null,
-    "side": "above"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "PIDILITIND": {
-    "ema21": 1589.8446765776398,
-    "ema8": 1589.065428365994,
-    "last_alert_date": "2027-01-01",
-    "side": "below"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "PIIND": {
-    "ema21": 1387.6312082269903,
-    "ema8": 1282.4472515619864,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "PNB": {
-    "ema21": 143.80672726348894,
-    "ema8": 142.7173205902608,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "PNBHOUSING": {
-    "ema21": 1113.8922812343637,
-    "ema8": 1101.4953008430005,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {
+      "CPR": {
+        "alert_date": "2027-01-01",
+        "baseline": true,
+        "level_name": "CP",
+        "level_value": 1119.23
+      }
+    },
+    "quarter": "2027-Q1"
   },
   "POLICYBZR": {
-    "ema21": 1217.2039006845603,
-    "ema8": 1246.8533608772086,
-    "last_alert_date": null,
-    "side": "above"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "POLYCAB": {
-    "ema21": 7311.835927653025,
-    "ema8": 7191.312981941288,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "POWERGRID": {
-    "ema21": 267.447009693048,
-    "ema8": 269.36595937742464,
-    "last_alert_date": null,
-    "side": "above"
+    "alerted_groups": {
+      "CPR": {
+        "alert_date": "2027-01-01",
+        "baseline": true,
+        "level_name": "TC",
+        "level_value": 269.48
+      }
+    },
+    "quarter": "2027-Q1"
   },
   "POWERINDIA": {
-    "ema21": 30811.42664726558,
-    "ema8": 30515.19965400175,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {
+      "CPR": {
+        "alert_date": "2027-01-01",
+        "baseline": true,
+        "level_name": "TC",
+        "level_value": 30103.33
+      }
+    },
+    "quarter": "2027-Q1"
   },
   "PREMIERENE": {
-    "ema21": 747.5528611315972,
-    "ema8": 706.0017086713481,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "PRESTIGE": {
-    "ema21": 1686.7387882974358,
-    "ema8": 1667.3516002708604,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {
+      "CPR": {
+        "alert_date": "2027-01-01",
+        "baseline": true,
+        "level_name": "TC",
+        "level_value": 1655.92
+      }
+    },
+    "quarter": "2027-Q1"
   },
   "RADICO": {
-    "ema21": 4387.564571046496,
-    "ema8": 4306.758605229352,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "RBLBANK": {
-    "ema21": 406.9868858748543,
-    "ema8": 408.9837531350393,
-    "last_alert_date": null,
-    "side": "above"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "RECLTD": {
-    "ema21": 284.01341549823394,
-    "ema8": 278.90487563724514,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "RELIANCE": {
-    "ema21": 1257.8391082000394,
-    "ema8": 1230.0186740617585,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "RVNL": {
-    "ema21": 182.6285829967717,
-    "ema8": 178.23182599333776,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "SAGILITY": {
-    "ema21": 42.54280139193055,
-    "ema8": 41.039559286042284,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "SAIL": {
-    "ema21": 153.4471939794818,
-    "ema8": 148.18264753221672,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "SBICARD": {
-    "ema21": 544.8852918534845,
-    "ema8": 530.670095670571,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {
+      "PrevLow": {
+        "alert_date": "2027-01-01",
+        "baseline": true,
+        "level_value": 516.6
+      }
+    },
+    "quarter": "2027-Q1"
   },
   "SBILIFE": {
-    "ema21": 1768.5326568969385,
-    "ema8": 1738.9492547338011,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "SBIN": {
-    "ema21": 1093.8116307880625,
-    "ema8": 1084.1417039302603,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {
+      "CPR": {
+        "alert_date": "2027-01-01",
+        "baseline": true,
+        "level_name": "CP",
+        "level_value": 1067.37
+      }
+    },
+    "quarter": "2027-Q1"
   },
   "SHREECEM": {
-    "ema21": 23064.76946750631,
-    "ema8": 22337.492429375692,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "SHRIRAMFIN": {
-    "ema21": 879.1476405185024,
-    "ema8": 853.1050799064981,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "SIEMENS": {
-    "ema21": 3726.4522373162613,
-    "ema8": 3757.1614466971164,
-    "last_alert_date": null,
-    "side": "above"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "SOLARINDS": {
-    "ema21": 19820.272410282,
-    "ema8": 19916.243537130307,
-    "last_alert_date": null,
-    "side": "above"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "SONACOMS": {
-    "ema21": 978.2438945432261,
-    "ema8": 1002.4191628504084,
-    "last_alert_date": null,
-    "side": "above"
+    "alerted_groups": {
+      "PrevHigh": {
+        "alert_date": "2027-01-01",
+        "baseline": true,
+        "level_value": 1034.0
+      }
+    },
+    "quarter": "2027-Q1"
   },
   "SRF": {
-    "ema21": 2537.877742968012,
-    "ema8": 2492.928293311034,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {
+      "CPR": {
+        "alert_date": "2027-01-01",
+        "baseline": true,
+        "level_name": "BC",
+        "level_value": 2478.15
+      }
+    },
+    "quarter": "2027-Q1"
   },
   "SUNPHARMA": {
-    "ema21": 2069.764417396414,
-    "ema8": 2136.943363414636,
-    "last_alert_date": null,
-    "side": "above"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "SUPREMEIND": {
-    "ema21": 3011.1258453020605,
-    "ema8": 2924.486520665297,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "SUZLON": {
-    "ema21": 32.931560660023955,
-    "ema8": 31.48434416377603,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "SWIGGY": {
-    "ema21": 201.31363613556854,
-    "ema8": 202.64669239324064,
-    "last_alert_date": null,
-    "side": "above"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "SYRMA": {
-    "ema21": 1635.1692594476765,
-    "ema8": 1647.048032338911,
-    "last_alert_date": null,
-    "side": "above"
+    "alerted_groups": {
+      "CPR": {
+        "alert_date": "2027-01-01",
+        "baseline": true,
+        "level_name": "CP",
+        "level_value": 1624.67
+      }
+    },
+    "quarter": "2027-Q1"
   },
   "TATACONSUM": {
-    "ema21": 1122.8876602601065,
-    "ema8": 1111.693162518677,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "TATAELXSI": {
-    "ema21": 3779.845263319946,
-    "ema8": 3728.8012835737472,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "TATAPOWER": {
-    "ema21": 324.3244081958131,
-    "ema8": 321.1660123036559,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "TATASTEEL": {
-    "ema21": 160.8864445242925,
-    "ema8": 157.6133901753285,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "TCS": {
-    "ema21": 2521.79284655955,
-    "ema8": 2500.655129086006,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "TECHM": {
-    "ema21": 921.7164358318668,
-    "ema8": 916.6143587137906,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "TIINDIA": {
-    "ema21": 2080.496299806651,
-    "ema8": 2004.5444197239376,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "TITAN": {
-    "ema21": 4744.900053671987,
-    "ema8": 4754.1990328983575,
-    "last_alert_date": null,
-    "side": "above"
+    "alerted_groups": {
+      "CPR": {
+        "alert_date": "2027-01-01",
+        "baseline": true,
+        "level_name": "TC",
+        "level_value": 4691.6
+      }
+    },
+    "quarter": "2027-Q1"
   },
   "TMPV": {
-    "ema21": 254.38258568347186,
-    "ema8": 248.61510454764402,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "TORNTPHARM": {
-    "ema21": 5074.346651172259,
-    "ema8": 5133.390572329848,
-    "last_alert_date": null,
-    "side": "above"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "TRENT": {
-    "ema21": 3250.970314678096,
-    "ema8": 3283.520619993752,
-    "last_alert_date": null,
-    "side": "above"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "TVSMOTOR": {
-    "ema21": 4341.623534837441,
-    "ema8": 4320.853073949474,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "UJJIVANSFB": {
-    "ema21": 53.19268245157912,
-    "ema8": 52.325439250229074,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "ULTRACEMCO": {
-    "ema21": 11921.284767280631,
-    "ema8": 11740.477786055513,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "UNIONBANK": {
-    "ema21": 200.43489388342832,
-    "ema8": 197.173582785826,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {
+      "CPR": {
+        "alert_date": "2027-01-01",
+        "baseline": true,
+        "level_name": "CP",
+        "level_value": 194.33
+      }
+    },
+    "quarter": "2027-Q1"
   },
   "UNITDSPR": {
-    "ema21": 1389.2755350086625,
-    "ema8": 1352.995277023503,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {
+      "CPR": {
+        "alert_date": "2027-01-01",
+        "baseline": true,
+        "level_name": "CP",
+        "level_value": 1349.03
+      }
+    },
+    "quarter": "2027-Q1"
   },
   "UNOMINDA": {
-    "ema21": 1385.2697843561893,
-    "ema8": 1393.4993535585545,
-    "last_alert_date": null,
-    "side": "above"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "UPL": {
-    "ema21": 509.0825640217947,
-    "ema8": 485.8373379838241,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "VBL": {
-    "ema21": 421.81451636694885,
-    "ema8": 416.94541914940976,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "VEDL": {
-    "ema21": 229.70631192476853,
-    "ema8": 224.84993459293986,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "VMM": {
-    "ema21": 85.54819963550587,
-    "ema8": 84.15422499294806,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "VOLTAS": {
-    "ema21": 1158.6809801546701,
-    "ema8": 1125.142773737221,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {
+      "CPR": {
+        "alert_date": "2027-01-01",
+        "baseline": true,
+        "level_name": "TC",
+        "level_value": 1081.75
+      }
+    },
+    "quarter": "2027-Q1"
   },
   "WAAREEENER": {
-    "ema21": 2103.9885261336863,
-    "ema8": 1941.9742270512888,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "WIPRO": {
-    "ema21": 188.66015305837445,
-    "ema8": 185.72024859262086,
-    "last_alert_date": null,
-    "side": "below"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "YESBANK": {
-    "ema21": 19.26244676572521,
-    "ema8": 20.41023215320526,
-    "last_alert_date": null,
-    "side": "above"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   },
   "ZYDUSLIFE": {
-    "ema21": 1278.0427639343022,
-    "ema8": 1299.7910557449202,
-    "last_alert_date": null,
-    "side": "above"
+    "alerted_groups": {},
+    "quarter": "2027-Q1"
   }
 }
