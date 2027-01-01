@@ -81,7 +81,7 @@ def load_state():
             loaded = json.load(handle)
         if not isinstance(loaded, dict):
             return {}, True
-        # Any legacy EMA record (or missing quarterly state) triggers a silent migration baseline.
+        # Any legacy record (or missing quarterly state) triggers a silent migration baseline.
         if not loaded or any(
             not isinstance(value, dict) or "quarter" not in value or "alerted_groups" not in value
             for value in loaded.values()
@@ -91,6 +91,15 @@ def load_state():
     except (OSError, json.JSONDecodeError) as error:
         print(f"State file could not be read; starting with baseline: {error}")
         return {}, True
+
+
+def get_live_price(symbol):
+    """Fallback to the latest one-minute Yahoo close when batch data omits a ticker."""
+    history = yf.Ticker(f"{symbol}.NS").history(period="1d", interval="1m")
+    if history is None or history.empty:
+        return None
+    close = pd.to_numeric(history["Close"], errors="coerce").dropna()
+    return float(close.iloc[-1]) if not close.empty else None
 
 
 def get_batch_live_prices():
@@ -118,7 +127,7 @@ def get_batch_live_prices():
     return prices
 
 
-def get_quarterly_levels(symbol, live_price, today, current_start, previous_start):
+def get_quarterly_levels(symbol, live_price, today, current_start, previous_start, baseline_run=False):
     history = yf.Ticker(f"{symbol}.NS").history(
         period="1y", interval="1d", auto_adjust=False
     )
@@ -139,15 +148,23 @@ def get_quarterly_levels(symbol, live_price, today, current_start, previous_star
     prev_high = float(pd.to_numeric(previous["High"], errors="coerce").max())
     prev_low = float(pd.to_numeric(previous["Low"], errors="coerce").min())
     prev_close_series = pd.to_numeric(previous["Close"], errors="coerce").dropna()
-    if prev_close_series.empty or not all(pd.notna(v) for v in (prev_high, prev_low, live_price)):
-        raise ValueError("invalid previous-quarter OHLC or live LTP")
+    if prev_close_series.empty or not all(pd.notna(v) for v in (prev_high, prev_low)):
+        raise ValueError("invalid previous-quarter OHLC")
+    if live_price is None and not baseline_run:
+        raise ValueError("no live LTP available")
     prev_close = float(prev_close_series.iloc[-1])
 
     today_rows = history.loc[dates == today]
-    if today_rows.empty:
+    if today_rows.empty and not baseline_run:
         raise ValueError(f"no developing daily candle for IST date {today}")
-    day_high = float(pd.to_numeric(today_rows["High"], errors="coerce").dropna().iloc[-1])
-    day_low = float(pd.to_numeric(today_rows["Low"], errors="coerce").dropna().iloc[-1])
+    if today_rows.empty:
+        day_high = day_low = None
+    else:
+        highs = pd.to_numeric(today_rows["High"], errors="coerce").dropna()
+        lows = pd.to_numeric(today_rows["Low"], errors="coerce").dropna()
+        if highs.empty or lows.empty:
+            raise ValueError("developing daily candle has invalid High/Low")
+        day_high, day_low = float(highs.iloc[-1]), float(lows.iloc[-1])
 
     span = prev_high - prev_low
     cp = (prev_high + prev_low + prev_close) / 3.0
@@ -170,7 +187,7 @@ def get_quarterly_levels(symbol, live_price, today, current_start, previous_star
         "levels": levels,
         "day_high": day_high,
         "day_low": day_low,
-        "price": float(live_price),
+        "price": float(live_price) if live_price is not None else None,
     }
 
 
@@ -224,10 +241,10 @@ def main():
     for symbol in WATCHLIST:
         try:
             live_price = batch_prices.get(symbol)
-            if live_price is None:
-                raise ValueError("no live LTP available from batch request")
+            if live_price is None and not baseline_run:
+                live_price = get_live_price(symbol)
             values = get_quarterly_levels(
-                symbol, live_price, today, current_start, previous_start
+                symbol, live_price, today, current_start, previous_start, baseline_run
             )
             scanned += 1
 
