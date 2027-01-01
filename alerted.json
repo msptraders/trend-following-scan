@@ -589,7 +589,13 @@
     "quarter": "2027-Q1"
   },
   "HINDPETRO": {
-    "alerted_groups": {},
+    "alerted_groups": {
+      "CPR": {
+        "alert_date": "2027-01-01",
+        "level_name": "TC",
+        "level_value": 385.31
+      }
+    },
     "quarter": "2027-Q1"
   },
   "HINDUNILVR": {
