@@ -1,4 +1,4 @@
-name: EMA Cross Under 8_21
+name: Key Level Hit
 
 on:
   schedule:
@@ -21,17 +21,17 @@ jobs:
         with:
           python-version: '3.11'
       - run: pip install -r requirements.txt
-      - name: Run EMA Cross Under 8_21
+      - name: Run Key Level Hit
         env:
           DISCORD_WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
-        run: python ema_cross_under_8_21.py
+        run: python key_level_hit.py
       - name: Save state only when changed
         run: |
           git config user.name "scanner-bot"
           git config user.email "bot@scanner.local"
           if ! git diff --quiet -- alerted.json; then
             git add alerted.json
-            git commit -m "update EMA Cross Under 8_21 state"
+            git commit -m "update Key Level Hit state"
             git push
           else
             echo "State unchanged; no state commit required"
