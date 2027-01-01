@@ -183,11 +183,44 @@ def get_quarterly_levels(symbol, live_price, today, current_start, previous_star
         "L3": prev_close - span * 1.1 / 4.0,
         "L4": prev_close - span * 1.1 / 2.0,
     }
+    # Historical quarter-to-date daily ranges are used only to seed baseline state.
+    quarter_to_date = history.loc[(dates >= current_start) & (dates <= today)].copy()
+    baseline_groups = {}
+    cpr_names = ("BC", "CP", "TC")
+    for stamp, row in quarter_to_date.iterrows():
+        row_high = pd.to_numeric(pd.Series([row["High"]]), errors="coerce").iloc[0]
+        row_low = pd.to_numeric(pd.Series([row["Low"]]), errors="coerce").iloc[0]
+        if pd.isna(row_high) or pd.isna(row_low):
+            continue
+        touch_date = stamp.date().isoformat()
+        if "CPR" not in baseline_groups:
+            for cpr_name in cpr_names:
+                cpr_value = levels[cpr_name]
+                if float(row_low) <= cpr_value <= float(row_high):
+                    baseline_groups["CPR"] = {
+                        "level_name": cpr_name,
+                        "level_value": round(cpr_value, 2),
+                        "alert_date": touch_date,
+                        "baseline": True,
+                    }
+                    break
+        for group in ("PrevHigh", "PrevLow", "R125", "S125", "H3", "H4", "L3", "L4"):
+            if group in baseline_groups:
+                continue
+            level_value = levels[group]
+            if float(row_low) <= level_value <= float(row_high):
+                baseline_groups[group] = {
+                    "level_value": round(level_value, 2),
+                    "alert_date": touch_date,
+                    "baseline": True,
+                }
+
     return {
         "levels": levels,
         "day_high": day_high,
         "day_low": day_low,
         "price": float(live_price) if live_price is not None else None,
+        "baseline_alerted_groups": baseline_groups,
     }
 
 
@@ -249,10 +282,35 @@ def main():
             scanned += 1
 
             previous = state.get(symbol)
-            if baseline_run or not isinstance(previous, dict) or "quarter" not in previous:
-                state[symbol] = {"quarter": quarter_key, "alerted_groups": {}}
+            # Baseline only for first migration/missing/invalid per-symbol state.
+            # A valid state from an earlier quarter follows the normal reset path below.
+            symbol_needs_baseline = (
+                baseline_run
+                or not isinstance(previous, dict)
+                or not isinstance(previous.get("quarter"), str)
+                or not isinstance(previous.get("alerted_groups"), dict)
+            )
+            if symbol_needs_baseline:
+                seeded_groups = values["baseline_alerted_groups"]
+                state[symbol] = {
+                    "quarter": quarter_key,
+                    "alerted_groups": seeded_groups,
+                }
                 state_changed = True
-                print(f"{symbol}: baseline seeded for {quarter_key}")
+                if seeded_groups:
+                    summary = []
+                    for group in LEVEL_GROUPS:
+                        if group in seeded_groups:
+                            item = seeded_groups[group]
+                            summary.append(
+                                f"CPR({item['level_name']})" if group == "CPR" else group
+                            )
+                    print(
+                        f"{symbol}: baseline seeded, already hit this quarter: "
+                        + ", ".join(summary)
+                    )
+                else:
+                    print(f"{symbol}: baseline seeded, no level hit this quarter yet")
                 continue
 
             if previous.get("quarter") != quarter_key:
